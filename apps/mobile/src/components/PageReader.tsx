@@ -142,7 +142,7 @@ export function PageReader({ pages, totalPages, caption, endLabel, endCard, moti
         </ScrollView>
       </View>
     ) : (
-      <ScrollView contentContainerStyle={styles.page}>
+      <ScrollView contentContainerStyle={[styles.page, width >= 600 && styles.pageWide]}>
         {renderArt(item.page, artW, artH)}
         {renderText(item.page, [t.story, { marginTop: space.xl }])}
       </ScrollView>
@@ -181,7 +181,7 @@ export function PageReader({ pages, totalPages, caption, endLabel, endCard, moti
             extraData={`${index}|${prefs.captions}|${prefs.reduceMotion}|${player.duration}|${player.cues.length}`}
             scrollEventThrottle={32}
             getItemLayout={(_, i) => ({ length: width, offset: width * i, index: i })}
-            renderItem={({ item }) => <View style={{ width, flex: 1 }}>{renderBody(item)}</View>}
+            renderItem={({ item }) => <View style={{ width, height: size.height }}>{renderBody(item)}</View>}
           />
         ) : null}
         {full && (ui || atEnd) ? (
@@ -277,6 +277,8 @@ function FullBtn({ icon, label, onPress, big, on, disabled }: { icon: React.Comp
 
 const styles = StyleSheet.create({
   page: { padding: space.xl, paddingBottom: space.xxxl },
+  // 폴더블 펼침·태블릿처럼 넓은 세로 화면: 그림+글을 가운데에 모아 위·아래 빈 공간을 줄임
+  pageWide: { flexGrow: 1, justifyContent: 'center' },
   sideRow: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.xl, paddingHorizontal: space.xl, paddingVertical: space.lg },
   sideText: { flexGrow: 1, justifyContent: 'center', paddingVertical: space.md },
   art: { width: '100%', borderRadius: radius.lg, backgroundColor: colors.surfaceWarm },

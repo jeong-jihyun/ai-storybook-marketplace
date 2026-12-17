@@ -1,5 +1,5 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SPEEDS } from '../motion/prefs';
 import { colors, fonts, MIN_TOUCH, radius, space } from '../theme';
 
@@ -55,6 +55,8 @@ export function PlayerBar({
   onReduce: () => void;
   onFull: () => void;
 }) {
+  // 폴더블 접힘처럼 아주 좁은 화면에서는 글자가 잘리지 않게 짧은 이름 사용
+  const narrow = useWindowDimensions().width < 400;
   const useVoice = voiceReady && narration;
   const main = playing ? '멈춰요' : finished ? '다시 해요' : useVoice ? '읽어줘요' : '움직여요';
   return (
@@ -75,7 +77,7 @@ export function PlayerBar({
         <Text style={styles.togLabel}>속도</Text>
       </Pressable>
       <Toggle icon="color-wand" label="움직임" on={!reduceMotion} onPress={onReduce} a11y={reduceMotion ? '그림 움직임 켜기' : '그림 움직임 줄이기'} />
-      <Toggle icon="expand" label="전체화면" on={false} onPress={onFull} a11y="전체화면으로 보기" />
+      <Toggle icon="expand" label={narrow ? '전체' : '전체화면'} on={false} onPress={onFull} a11y="전체화면으로 보기" />
     </View>
   );
 }

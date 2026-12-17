@@ -131,7 +131,7 @@ export default function BookDetailScreen() {
         // 가로: 표지 왼쪽 · 설명 오른쪽
         <View style={{ flex: 1, flexDirection: 'row' }}>
           <View style={[styles.coverArea, styles.coverSide]}>
-            <Cover url={b.coverUrl} width={Math.min(220, (height - 220) * 0.75)} label={b.title} />
+            <Cover url={b.coverUrl} width={Math.min(320, Math.max(160, (height - 220) * 0.75))} label={b.title} />
           </View>
           <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 120 }}>
             {info}

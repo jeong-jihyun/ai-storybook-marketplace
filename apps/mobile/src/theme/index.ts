@@ -49,8 +49,15 @@ export const shadow = Platform.select({
 
 /** 세로 화면 최대 폭 (PC 웹에서 세로 창이면 폰 크기로 보이게) */
 export const MAX_APP_WIDTH = 480;
-/** 가로 화면 최대 폭 */
-export const MAX_WIDE_WIDTH = 1100;
+/** 가로 화면 최대 폭 (PC·폴더블 펼침) */
+export const MAX_WIDE_WIDTH = 1200;
+/** 중간 폭(폴더블 펼침 세로·태블릿 세로) 최대 폭 */
+export const MAX_MEDIUM_WIDTH = 720;
+/** 폭 구간 경계: 이보다 좁으면 compact, 넓으면 medium/expanded */
+export const BREAK_MEDIUM = 600;
+export const BREAK_EXPANDED = 960;
+/** 넓은 화면의 왼쪽 메뉴 폭 */
+export const RAIL_WIDTH = 104;
 /** 입력 화면(로그인·가입·계정) 최대 폭 — 가로에서도 너무 길게 늘어나지 않게 */
 export const MAX_FORM_WIDTH = 560;
 /** 손가락으로 누르기 쉬운 최소 크기 */

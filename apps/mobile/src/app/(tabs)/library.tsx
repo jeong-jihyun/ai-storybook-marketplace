@@ -19,7 +19,7 @@ export default function Library() {
   const lib = useLibrary();
   const layout = useLayout();
   const cols = layout.gridColumns(space.lg, space.xl);
-  const cardW = Math.floor((layout.contentWidth - space.xl * 2 - space.lg * (cols - 1)) / cols);
+  const cardW = Math.floor((layout.listWidth - space.xl * 2 - space.lg * (cols - 1)) / cols);
 
   if (!user) {
     return (

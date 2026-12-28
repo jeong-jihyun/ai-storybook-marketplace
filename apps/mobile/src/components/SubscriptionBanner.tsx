@@ -39,7 +39,7 @@ export function SubscriptionBanner({ compact }: { compact?: boolean }) {
 }
 
 const styles = StyleSheet.create({
-  box: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.lg, borderRadius: radius.lg, backgroundColor: colors.sunSoft, borderWidth: 1.5, borderColor: '#F7DE8E' },
+  box: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.lg, borderRadius: radius.lg, backgroundColor: colors.sunSoft, borderWidth: 1.5, borderColor: '#F5D77F' },
   compact: { paddingVertical: space.md, borderRadius: radius.md },
   title: { fontFamily: fonts.title, fontSize: 16, color: colors.ink },
 });

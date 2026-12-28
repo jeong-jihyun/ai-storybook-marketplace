@@ -13,7 +13,7 @@ export function Screen({ children, edges = ['top'], form }: { children: ReactNod
   // 가로일 때는 노치가 옆에 오므로 좌우 안전 영역도 지킨다
   const safeEdges: Edge[] = Platform.OS === 'web' ? [] : landscape ? [...new Set<Edge>([...edges, 'left', 'right'])] : edges;
   return (
-    <SafeAreaView style={styles.safe} edges={safeEdges}>
+    <SafeAreaView style={[styles.safe, Platform.OS === 'web' && ({ backgroundImage: `linear-gradient(180deg, ${colors.bgTop} 0%, ${colors.bg} 38%, #F4FAFF 100%)` } as object)]} edges={safeEdges}>
       <View style={[styles.inner, { maxWidth: form ? formWidth : contentWidth }]}>{children}</View>
     </SafeAreaView>
   );

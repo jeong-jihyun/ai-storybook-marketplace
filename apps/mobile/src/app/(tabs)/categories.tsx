@@ -7,7 +7,7 @@ import { useCategories } from '../../hooks/queries';
 import { colors, fonts, MIN_TOUCH, radius, shadow, space, type as t } from '../../theme';
 
 const AGES = [3, 4, 5, 6, 7, 8, 9, 10];
-const TINTS = ['#FFF1DE', '#E3F3FC', '#E6F6E1', '#ECE8FB', '#FFF4D1'];
+const TINTS = ['#FFF3DC', '#DDF1FD', '#E3F6DE', '#ECE8FB', '#FFF1C9'];
 
 export default function Categories() {
   const router = useRouter();

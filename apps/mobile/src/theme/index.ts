@@ -1,29 +1,30 @@
-// 디자인 시스템 v1.0 "따뜻한 그림책" — 모든 화면은 이 값만 사용한다. (화면에 색·크기 직접 쓰지 않기)
+// 디자인 시스템 v2.0 "하늘 동산" (v1.0 "따뜻한 그림책"에서 변경: 하늘색 바탕 + 밝은 주황 + 파란 윤곽 카드) — 모든 화면은 이 값만 사용한다. (화면에 색·크기 직접 쓰지 않기)
 // 문서: docs/09-design-system.md
 import { Platform } from 'react-native';
 
 export const colors = {
-  bg: '#FFF8EE', // 크림색 종이 바탕
+  bg: '#E9F6FE', // 맑은 하늘색 바탕 (웹은 위→아래 그라데이션)
+  bgTop: '#CDEBFB',
   surface: '#FFFFFF',
-  surfaceWarm: '#FFF1DE', // 강조 상자 바탕
-  primary: '#E8772E', // 주황 (버튼·강조)
-  primaryPressed: '#C9611D',
-  primaryText: '#B5520F', // 흰 바탕 위 주황 글자 (대비 4.5:1 이상)
-  sky: '#5BB8E8', // 하늘색 보조
-  skySoft: '#E3F3FC',
+  surfaceWarm: '#FFF3DC', // 강조 상자 바탕
+  primary: '#F7931E', // 밝은 주황 (버튼·강조)
+  primaryPressed: '#E07F0A',
+  primaryText: '#C25E00', // 흰 바탕 위 주황 글자 (대비 4.5:1 이상)
+  sky: '#4FB0EA', // 하늘색 보조
+  skySoft: '#DDF1FD',
   sun: '#FFD166', // 노랑 포인트 (별·배지)
-  sunSoft: '#FFF4D1',
-  ink: '#3D2C1E', // 본문 글자 (진한 갈색)
-  inkSoft: '#7A6552', // 보조 글자
-  inkMute: '#A8937F', // 흐린 글자
-  line: '#F0E2CF', // 구분선·테두리
+  sunSoft: '#FFF1C9',
+  ink: '#262B45', // 본문 글자 (진한 남색)
+  inkSoft: '#5D6685', // 보조 글자
+  inkMute: '#8F98B3', // 흐린 글자
+  line: '#C9E4F5', // 구분선·테두리 (연한 파랑)
   success: '#3E9B4F',
   danger: '#D64545',
   white: '#FFFFFF',
-  overlay: 'rgba(61, 44, 30, 0.45)',
+  overlay: 'rgba(38, 43, 69, 0.45)',
 } as const;
 
-export const radius = { sm: 10, md: 16, lg: 24, pill: 999 } as const;
+export const radius = { sm: 12, md: 18, lg: 26, pill: 999 } as const;
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32 } as const;
 
 export const fonts = {
@@ -43,8 +44,8 @@ export const type = {
 } as const;
 
 export const shadow = Platform.select({
-  web: { boxShadow: '0 4px 14px rgba(122, 101, 82, 0.14)' },
-  default: { shadowColor: '#7A6552', shadowOpacity: 0.14, shadowRadius: 10, shadowOffset: { width: 0, height: 4 }, elevation: 3 },
+  web: { boxShadow: '0 6px 18px rgba(63, 120, 170, 0.16)' },
+  default: { shadowColor: '#3F78AA', shadowOpacity: 0.16, shadowRadius: 10, shadowOffset: { width: 0, height: 4 }, elevation: 3 },
 }) as object;
 
 /** 세로 화면 최대 폭 (PC 웹에서 세로 창이면 폰 크기로 보이게) */

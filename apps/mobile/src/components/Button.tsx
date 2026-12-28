@@ -26,7 +26,7 @@ export function Button({ label, onPress, variant = 'primary', sub, disabled }: P
     >
       <View style={styles.row}>
         <Text style={[styles.label, { color: primary ? colors.white : colors.primaryText }]}>{label}</Text>
-        {sub ? <Text style={[styles.sub, { color: primary ? '#FFE9D6' : colors.inkSoft }]}>{sub}</Text> : null}
+        {sub ? <Text style={[styles.sub, { color: primary ? '#FFF3E0' : colors.inkSoft }]}>{sub}</Text> : null}
       </View>
     </Pressable>
   );

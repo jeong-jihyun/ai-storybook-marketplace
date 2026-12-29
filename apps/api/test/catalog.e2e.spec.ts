@@ -32,10 +32,10 @@ describe.each(targets)('카탈로그 API (%s)', (_name, databaseUrl) => {
 
   it('목록: 최신순 기본, 페이지네이션', async () => {
     const res = await api().get('/api/v1/books?limit=4').expect(200);
-    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 12, hasNext: true });
-    expect(res.body.items[0].title).toBe('꼬마 두더지 모모의 별빛 굴');
-    const p3 = await api().get('/api/v1/books?limit=4&page=3').expect(200);
-    expect(p3.body.items).toHaveLength(4);
+    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 13, hasNext: true });
+    expect(res.body.items[0].title).toBe('꼬마 고슴도치 콩콩이의 장난감 정리');
+    const p3 = await api().get('/api/v1/books?limit=4&page=4').expect(200);
+    expect(p3.body.items).toHaveLength(1);
     expect(p3.body.hasNext).toBe(false);
   });
 

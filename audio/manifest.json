@@ -1,13 +1,13 @@
 {
- "version": 1,
- "voice": "ko-KR-SunHiNeural",
+ "version": 2,
  "books": {
   "b0000001-5b00-4c00-8000-000000000001": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-01.mp3",
      "duration": 10.96,
-     "hash": "2fce8bc103a0",
+     "hash": "de347f6b4188",
+     "textHash": 974871794,
      "cues": [
       {
        "start": 0.45,
@@ -24,7 +24,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-02.mp3",
      "duration": 11.2,
-     "hash": "1732e5f20707",
+     "hash": "d1a8fd54e168",
+     "textHash": 1229115921,
      "cues": [
       {
        "start": 0.45,
@@ -41,7 +42,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-03.mp3",
      "duration": 8.99,
-     "hash": "59bebb8d864c",
+     "hash": "5a0c415fc401",
+     "textHash": 3621721826,
      "cues": [
       {
        "start": 0.45,
@@ -53,7 +55,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-04.mp3",
      "duration": 11.89,
-     "hash": "743161cf196f",
+     "hash": "91a5eab56ac8",
+     "textHash": 1241075044,
      "cues": [
       {
        "start": 0.45,
@@ -70,7 +73,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-05.mp3",
      "duration": 10.12,
-     "hash": "cad6e898525a",
+     "hash": "a57d9b57c5b0",
+     "textHash": 1256830243,
      "cues": [
       {
        "start": 0.45,
@@ -87,7 +91,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-06.mp3",
      "duration": 10.26,
-     "hash": "77cca2252429",
+     "hash": "90dc936570b4",
+     "textHash": 3211827142,
      "cues": [
       {
        "start": 0.45,
@@ -104,7 +109,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-07.mp3",
      "duration": 11.01,
-     "hash": "a595840c9ffe",
+     "hash": "d8706e2b8223",
+     "textHash": 2293241875,
      "cues": [
       {
        "start": 0.45,
@@ -121,7 +127,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000001/page-08.mp3",
      "duration": 13.69,
-     "hash": "0b6fa823f243",
+     "hash": "283255e38635",
+     "textHash": 2584967103,
      "cues": [
       {
        "start": 0.45,
@@ -145,14 +152,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000002": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-01.mp3",
      "duration": 10.12,
-     "hash": "8b3f722fed69",
+     "hash": "e007aaad5c89",
+     "textHash": 3386442627,
      "cues": [
       {
        "start": 0.45,
@@ -169,7 +178,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-02.mp3",
      "duration": 10.79,
-     "hash": "dbb103b7e28d",
+     "hash": "c22ff6219faf",
+     "textHash": 3280950487,
      "cues": [
       {
        "start": 0.45,
@@ -186,7 +196,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-03.mp3",
      "duration": 11.85,
-     "hash": "645cd1f86fda",
+     "hash": "9593ddac2ec1",
+     "textHash": 3588451784,
      "cues": [
       {
        "start": 0.45,
@@ -208,7 +219,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-04.mp3",
      "duration": 11.13,
-     "hash": "5302e0677ba5",
+     "hash": "7695f110fe4f",
+     "textHash": 3672813306,
      "cues": [
       {
        "start": 0.45,
@@ -225,7 +237,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-05.mp3",
      "duration": 9.37,
-     "hash": "04919bcff3f7",
+     "hash": "f303f5b7044b",
+     "textHash": 1639856001,
      "cues": [
       {
        "start": 0.45,
@@ -242,7 +255,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-06.mp3",
      "duration": 12.23,
-     "hash": "c58ea85bb9f3",
+     "hash": "14cd6bad2027",
+     "textHash": 4194467504,
      "cues": [
       {
        "start": 0.45,
@@ -259,7 +273,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-07.mp3",
      "duration": 9.9,
-     "hash": "0f833cc77462",
+     "hash": "c7d6b02b1275",
+     "textHash": 1165532499,
      "cues": [
       {
        "start": 0.45,
@@ -276,7 +291,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000002/page-08.mp3",
      "duration": 10.6,
-     "hash": "1a1e6c9ddfe2",
+     "hash": "0f330beb3f34",
+     "textHash": 365154525,
      "cues": [
       {
        "start": 0.45,
@@ -290,14 +306,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000003": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-01.mp3",
      "duration": 10.67,
-     "hash": "5f9c5bb894c9",
+     "hash": "88d7c74e04a7",
+     "textHash": 1302306542,
      "cues": [
       {
        "start": 0.45,
@@ -314,7 +332,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-02.mp3",
      "duration": 10.6,
-     "hash": "18b7b08cf47d",
+     "hash": "cdb7008a539a",
+     "textHash": 1128309066,
      "cues": [
       {
        "start": 0.45,
@@ -331,7 +350,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-03.mp3",
      "duration": 8.8,
-     "hash": "f4e21d8fa8f9",
+     "hash": "1807caec06c3",
+     "textHash": 3872989660,
      "cues": [
       {
        "start": 0.45,
@@ -348,7 +368,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-04.mp3",
      "duration": 10.17,
-     "hash": "398079c5da2c",
+     "hash": "7ac3148f8416",
+     "textHash": 2484197737,
      "cues": [
       {
        "start": 0.45,
@@ -365,7 +386,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-05.mp3",
      "duration": 9.73,
-     "hash": "1c623e5f191b",
+     "hash": "2d8864a8a11e",
+     "textHash": 4225176032,
      "cues": [
       {
        "start": 0.45,
@@ -382,7 +404,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-06.mp3",
      "duration": 9.85,
-     "hash": "4fb0b771dc87",
+     "hash": "c7f773688923",
+     "textHash": 2707346917,
      "cues": [
       {
        "start": 0.45,
@@ -399,7 +422,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-07.mp3",
      "duration": 9.88,
-     "hash": "433eb890de75",
+     "hash": "e7a2614ede44",
+     "textHash": 1457292310,
      "cues": [
       {
        "start": 0.45,
@@ -416,7 +440,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000003/page-08.mp3",
      "duration": 7.26,
-     "hash": "621ec3cd4e1e",
+     "hash": "bba6dba73308",
+     "textHash": 3856535403,
      "cues": [
       {
        "start": 0.45,
@@ -425,14 +450,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000004": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-01.mp3",
      "duration": 9.83,
-     "hash": "1ce5ad7c9d48",
+     "hash": "8a9ab70b7d57",
+     "textHash": 3043532900,
      "cues": [
       {
        "start": 0.45,
@@ -449,7 +476,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-02.mp3",
      "duration": 8.22,
-     "hash": "d40c1a62d44c",
+     "hash": "4fa6b1764b40",
+     "textHash": 3602909413,
      "cues": [
       {
        "start": 0.45,
@@ -461,7 +489,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-03.mp3",
      "duration": 9.57,
-     "hash": "573eff91484c",
+     "hash": "be8bd0d7ac85",
+     "textHash": 508860711,
      "cues": [
       {
        "start": 0.45,
@@ -478,7 +507,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-04.mp3",
      "duration": 8.99,
-     "hash": "5cf30c3da5c1",
+     "hash": "26ae8dcb1069",
+     "textHash": 659194725,
      "cues": [
       {
        "start": 0.45,
@@ -495,7 +525,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-05.mp3",
      "duration": 9.47,
-     "hash": "78c396bdfdc6",
+     "hash": "db00fd116968",
+     "textHash": 3893623350,
      "cues": [
       {
        "start": 0.45,
@@ -512,7 +543,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-06.mp3",
      "duration": 8.44,
-     "hash": "01cc248112bb",
+     "hash": "1dcbb2d7ef38",
+     "textHash": 1174731253,
      "cues": [
       {
        "start": 0.45,
@@ -524,7 +556,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-07.mp3",
      "duration": 9.28,
-     "hash": "278add56b25f",
+     "hash": "7dd74af676c4",
+     "textHash": 1103026263,
      "cues": [
       {
        "start": 0.45,
@@ -541,7 +574,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000004/page-08.mp3",
      "duration": 8.85,
-     "hash": "82b3fd0f99db",
+     "hash": "457dc698c8e7",
+     "textHash": 44977734,
      "cues": [
       {
        "start": 0.45,
@@ -555,14 +589,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000005": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-01.mp3",
      "duration": 7.55,
-     "hash": "b894a0a99ae9",
+     "hash": "35a856c2cb69",
+     "textHash": 1562695317,
      "cues": [
       {
        "start": 0.45,
@@ -574,7 +610,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-02.mp3",
      "duration": 10.55,
-     "hash": "fc82688071e8",
+     "hash": "e117b0be2d85",
+     "textHash": 1658971710,
      "cues": [
       {
        "start": 0.45,
@@ -591,7 +628,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-03.mp3",
      "duration": 10.72,
-     "hash": "03674475a2a8",
+     "hash": "24671334a128",
+     "textHash": 2492536612,
      "cues": [
       {
        "start": 0.45,
@@ -613,7 +651,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-04.mp3",
      "duration": 9.09,
-     "hash": "c5c58eff1986",
+     "hash": "f164628ff01d",
+     "textHash": 2771426234,
      "cues": [
       {
        "start": 0.45,
@@ -625,7 +664,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-05.mp3",
      "duration": 9.4,
-     "hash": "6669cef99a98",
+     "hash": "050d6b1e84fb",
+     "textHash": 1558578227,
      "cues": [
       {
        "start": 0.45,
@@ -642,7 +682,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-06.mp3",
      "duration": 8.17,
-     "hash": "a79c4efe3606",
+     "hash": "c6d3fb2a02a8",
+     "textHash": 1058620252,
      "cues": [
       {
        "start": 0.45,
@@ -659,7 +700,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-07.mp3",
      "duration": 10.5,
-     "hash": "7ecda8bc6ee0",
+     "hash": "dc2c764acc77",
+     "textHash": 3226792695,
      "cues": [
       {
        "start": 0.45,
@@ -676,7 +718,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000005/page-08.mp3",
      "duration": 8.63,
-     "hash": "ebc53ca2b54b",
+     "hash": "a34cd31a381d",
+     "textHash": 2895006378,
      "cues": [
       {
        "start": 0.45,
@@ -690,14 +733,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000006": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-01.mp3",
      "duration": 9.37,
-     "hash": "b9a44bf91c7f",
+     "hash": "da33dbe23331",
+     "textHash": 1860905986,
      "cues": [
       {
        "start": 0.45,
@@ -714,7 +759,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-02.mp3",
      "duration": 9.78,
-     "hash": "4f89b981d149",
+     "hash": "8c787176fe5e",
+     "textHash": 2326592862,
      "cues": [
       {
        "start": 0.45,
@@ -731,7 +777,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-03.mp3",
      "duration": 10.26,
-     "hash": "99257769c1a0",
+     "hash": "d6cae3d31d8b",
+     "textHash": 2399380539,
      "cues": [
       {
        "start": 0.45,
@@ -748,7 +795,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-04.mp3",
      "duration": 8.25,
-     "hash": "0fca8c70ed81",
+     "hash": "73a29bdaa98c",
+     "textHash": 2236825067,
      "cues": [
       {
        "start": 0.45,
@@ -760,7 +808,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-05.mp3",
      "duration": 9.21,
-     "hash": "9dafadcaf691",
+     "hash": "9d864ecdf169",
+     "textHash": 4174116439,
      "cues": [
       {
        "start": 0.45,
@@ -777,7 +826,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-06.mp3",
      "duration": 10.0,
-     "hash": "1cee1dab2ccb",
+     "hash": "ec47e6480946",
+     "textHash": 3321064449,
      "cues": [
       {
        "start": 0.45,
@@ -794,7 +844,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-07.mp3",
      "duration": 9.52,
-     "hash": "cba5cdfe11e5",
+     "hash": "5cc6cbb87883",
+     "textHash": 1568549610,
      "cues": [
       {
        "start": 0.45,
@@ -811,7 +862,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000006/page-08.mp3",
      "duration": 9.73,
-     "hash": "b687a2fbed26",
+     "hash": "c2536b3c38b9",
+     "textHash": 926569409,
      "cues": [
       {
        "start": 0.45,
@@ -825,14 +877,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000007": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-01.mp3",
      "duration": 10.48,
-     "hash": "667895abcb36",
+     "hash": "73b4756f1843",
+     "textHash": 2803863643,
      "cues": [
       {
        "start": 0.45,
@@ -849,7 +903,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-02.mp3",
      "duration": 10.62,
-     "hash": "e9338ffb2ba6",
+     "hash": "97bde101d065",
+     "textHash": 2439279997,
      "cues": [
       {
        "start": 0.45,
@@ -871,7 +926,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-03.mp3",
      "duration": 8.51,
-     "hash": "48ace5182233",
+     "hash": "0ccf6c08ef17",
+     "textHash": 367968532,
      "cues": [
       {
        "start": 0.45,
@@ -888,7 +944,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-04.mp3",
      "duration": 12.57,
-     "hash": "4351de790dd4",
+     "hash": "0caf58aaa6e6",
+     "textHash": 1806902226,
      "cues": [
       {
        "start": 0.45,
@@ -920,7 +977,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-05.mp3",
      "duration": 9.42,
-     "hash": "741b07238548",
+     "hash": "923d4e36be27",
+     "textHash": 266224358,
      "cues": [
       {
        "start": 0.45,
@@ -947,7 +1005,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-06.mp3",
      "duration": 9.09,
-     "hash": "0689acec7995",
+     "hash": "cddb7aec20d4",
+     "textHash": 3467688969,
      "cues": [
       {
        "start": 0.45,
@@ -974,7 +1033,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-07.mp3",
      "duration": 10.84,
-     "hash": "62631ce8d407",
+     "hash": "db8e0f8a0d2e",
+     "textHash": 1751968880,
      "cues": [
       {
        "start": 0.45,
@@ -996,7 +1056,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000007/page-08.mp3",
      "duration": 10.55,
-     "hash": "272137ba473a",
+     "hash": "bc8dc615793c",
+     "textHash": 1772317159,
      "cues": [
       {
        "start": 0.45,
@@ -1015,14 +1076,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000008": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-01.mp3",
      "duration": 9.71,
-     "hash": "201cd4600729",
+     "hash": "0a8e23216625",
+     "textHash": 827163656,
      "cues": [
       {
        "start": 0.45,
@@ -1039,7 +1102,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-02.mp3",
      "duration": 11.92,
-     "hash": "2f2c8a29f3f6",
+     "hash": "3932ba47f9a3",
+     "textHash": 2873965963,
      "cues": [
       {
        "start": 0.45,
@@ -1061,7 +1125,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-03.mp3",
      "duration": 7.55,
-     "hash": "04045dc75824",
+     "hash": "27c1015c925c",
+     "textHash": 3040589812,
      "cues": [
       {
        "start": 0.45,
@@ -1073,7 +1138,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-04.mp3",
      "duration": 8.32,
-     "hash": "95b8104a78bd",
+     "hash": "27783f330f32",
+     "textHash": 109846042,
      "cues": [
       {
        "start": 0.45,
@@ -1085,7 +1151,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-05.mp3",
      "duration": 7.98,
-     "hash": "9566387d7028",
+     "hash": "101c3f120d07",
+     "textHash": 520319533,
      "cues": [
       {
        "start": 0.45,
@@ -1097,7 +1164,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-06.mp3",
      "duration": 8.65,
-     "hash": "3f2bfef458c8",
+     "hash": "557491497800",
+     "textHash": 2770162825,
      "cues": [
       {
        "start": 0.45,
@@ -1109,7 +1177,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-07.mp3",
      "duration": 8.65,
-     "hash": "173c4693da72",
+     "hash": "b7f431cc28ef",
+     "textHash": 1323447286,
      "cues": [
       {
        "start": 0.45,
@@ -1126,7 +1195,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000008/page-08.mp3",
      "duration": 8.97,
-     "hash": "78337a720b0d",
+     "hash": "98615387b6ee",
+     "textHash": 1413471274,
      "cues": [
       {
        "start": 0.45,
@@ -1140,14 +1210,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000009": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-01.mp3",
      "duration": 10.98,
-     "hash": "1b1105cb5b40",
+     "hash": "78ac00e8cb6c",
+     "textHash": 3123423735,
      "cues": [
       {
        "start": 0.45,
@@ -1164,7 +1236,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-02.mp3",
      "duration": 8.37,
-     "hash": "6c56cb0c8ef4",
+     "hash": "58d93ece8121",
+     "textHash": 385735989,
      "cues": [
       {
        "start": 0.45,
@@ -1176,7 +1249,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-03.mp3",
      "duration": 9.54,
-     "hash": "f913e11f2096",
+     "hash": "bc728b5e8bd7",
+     "textHash": 1625491201,
      "cues": [
       {
        "start": 0.45,
@@ -1193,7 +1267,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-04.mp3",
      "duration": 8.58,
-     "hash": "e96af57ea744",
+     "hash": "1f116bdcba0d",
+     "textHash": 3701158470,
      "cues": [
       {
        "start": 0.45,
@@ -1205,7 +1280,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-05.mp3",
      "duration": 9.93,
-     "hash": "6b6ac550304e",
+     "hash": "8c88dde04b6b",
+     "textHash": 1492575192,
      "cues": [
       {
        "start": 0.45,
@@ -1222,7 +1298,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-06.mp3",
      "duration": 8.17,
-     "hash": "cbcad465bfc2",
+     "hash": "df63e19e7737",
+     "textHash": 4111585887,
      "cues": [
       {
        "start": 0.45,
@@ -1239,7 +1316,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-07.mp3",
      "duration": 10.48,
-     "hash": "9d44c92ec998",
+     "hash": "c846f9a9ee9b",
+     "textHash": 1340896422,
      "cues": [
       {
        "start": 0.45,
@@ -1256,7 +1334,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000009/page-08.mp3",
      "duration": 10.93,
-     "hash": "b4b9f6615207",
+     "hash": "cc03ff5e2888",
+     "textHash": 2589815645,
      "cues": [
       {
        "start": 0.45,
@@ -1275,14 +1354,16 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
   },
   "b0000001-5b00-4c00-8000-000000000010": {
    "pages": {
     "1": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-01.mp3",
      "duration": 12.59,
-     "hash": "43c29a871242",
+     "hash": "4ee9e48a76af",
+     "textHash": 3325996118,
      "cues": [
       {
        "start": 0.45,
@@ -1309,7 +1390,8 @@
     "2": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-02.mp3",
      "duration": 12.88,
-     "hash": "a2359758f527",
+     "hash": "5dc35f52b774",
+     "textHash": 1756634670,
      "cues": [
       {
        "start": 0.45,
@@ -1336,7 +1418,8 @@
     "3": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-03.mp3",
      "duration": 10.67,
-     "hash": "9dfa8f2eb3e8",
+     "hash": "a4e9ccaa6a3e",
+     "textHash": 4194211962,
      "cues": [
       {
        "start": 0.45,
@@ -1358,7 +1441,8 @@
     "4": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-04.mp3",
      "duration": 8.82,
-     "hash": "99d29ff12b52",
+     "hash": "3983dbb75005",
+     "textHash": 1035477187,
      "cues": [
       {
        "start": 0.45,
@@ -1375,7 +1459,8 @@
     "5": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-05.mp3",
      "duration": 11.27,
-     "hash": "fec34ba4749a",
+     "hash": "309cbc955265",
+     "textHash": 2260752430,
      "cues": [
       {
        "start": 0.45,
@@ -1392,7 +1477,8 @@
     "6": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-06.mp3",
      "duration": 9.97,
-     "hash": "061a39d67a37",
+     "hash": "1e0a9aeea3c7",
+     "textHash": 636991791,
      "cues": [
       {
        "start": 0.45,
@@ -1409,7 +1495,8 @@
     "7": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-07.mp3",
      "duration": 10.36,
-     "hash": "9f31176f466c",
+     "hash": "2292b55dd771",
+     "textHash": 2695210144,
      "cues": [
       {
        "start": 0.45,
@@ -1426,7 +1513,8 @@
     "8": {
      "file": "files/b0000001-5b00-4c00-8000-000000000010/page-08.mp3",
      "duration": 8.17,
-     "hash": "03865af9fcb7",
+     "hash": "71166834a179",
+     "textHash": 3676678393,
      "cues": [
       {
        "start": 0.45,
@@ -1435,7 +1523,202 @@
       }
      ]
     }
-   }
+   },
+   "voice": "ko-KR-SunHiNeural"
+  },
+  "b0000001-5b00-4c00-8000-000000000011": {
+   "pages": {
+    "1": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-01.mp3",
+     "duration": 17.05,
+     "hash": "34c556d90fe7",
+     "textHash": 4186509448,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 6.24,
+       "text": "해가 지는 숲속, 꼬마 여우 단풍이는 빨간 목도리를 꼭 여몄어요."
+      },
+      {
+       "start": 6.19,
+       "end": 11.59,
+       "text": "오늘은 처음으로 혼자서 반딧불 호수까지 가 보기로 했거든요."
+      },
+      {
+       "start": 11.59,
+       "end": 13.56,
+       "text": "할 수 있어."
+      },
+      {
+       "start": 13.56,
+       "end": 16.4,
+       "text": "나는 씩씩한 단풍이니까!"
+      }
+     ]
+    },
+    "2": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-02.mp3",
+     "duration": 14.44,
+     "hash": "2737a922ea25",
+     "textHash": 3121688251,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 5.16,
+       "text": "숲길에 들어서자 나뭇잎이 사각사각 소리를 냈어요."
+      },
+      {
+       "start": 5.11,
+       "end": 8.52,
+       "text": "단풍이의 귀가 쫑긋 올라갔어요."
+      },
+      {
+       "start": 8.52,
+       "end": 13.77,
+       "text": "그런데 길 한가운데에 커다란 통나무가 떡하니 누워 있었어요."
+      }
+     ]
+    },
+    "3": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-03.mp3",
+     "duration": 16.21,
+     "hash": "d0938e7214b8",
+     "textHash": 2592663271,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 6.26,
+       "text": "단풍이는 통나무 위로 폴짝 뛰어 보았지만 앞발이 닿지 않았어요."
+      },
+      {
+       "start": 6.21,
+       "end": 12.51,
+       "text": "아이고, 어떻게 넘지?\" 그때 통나무 밑에서 작은 소리가 들렸어요."
+      },
+      {
+       "start": 12.51,
+       "end": 15.55,
+       "text": "찍찍, 나 좀 도와줘!"
+      }
+     ]
+    },
+    "4": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-04.mp3",
+     "duration": 15.97,
+     "hash": "c2ad4de66c9a",
+     "textHash": 2954398664,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 6.27,
+       "text": "통나무 밑에는 아기 쥐 도리가 꼬리가 끼어 울상을 짓고 있었어요."
+      },
+      {
+       "start": 6.22,
+       "end": 10.92,
+       "text": "단풍이는 두 앞발로 통나무를 영차영차 밀었어요."
+      },
+      {
+       "start": 10.92,
+       "end": 15.32,
+       "text": "통나무가 조금 움직이자 도리가 쏙 빠져나왔어요."
+      }
+     ]
+    },
+    "5": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-05.mp3",
+     "duration": 14.22,
+     "hash": "82a45fcce90c",
+     "textHash": 3177407281,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 3.06,
+       "text": "고마워, 단풍아!"
+      },
+      {
+       "start": 3.01,
+       "end": 8.23,
+       "text": "내가 호수로 가는 지름길을 알아.\" 도리가 앞장서서 달렸어요."
+      },
+      {
+       "start": 8.23,
+       "end": 13.57,
+       "text": "둘은 이슬 맺힌 풀숲을 지나 징검다리 앞에 멈춰 섰어요."
+      }
+     ]
+    },
+    "6": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-06.mp3",
+     "duration": 17.27,
+     "hash": "bb963565854e",
+     "textHash": 3793187499,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 4.71,
+       "text": "징검다리 아래로 시냇물이 졸졸졸 흘렀어요."
+      },
+      {
+       "start": 4.66,
+       "end": 8.99,
+       "text": "단풍이는 무서워서 다리가 덜덜 떨렸어요."
+      },
+      {
+       "start": 8.99,
+       "end": 16.6,
+       "text": "하나, 둘, 셋 하고 같이 건너자.\" 도리가 단풍이의 앞발을 꼭 잡아 주었어요."
+      }
+     ]
+    },
+    "7": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-07.mp3",
+     "duration": 16.05,
+     "hash": "b4bd0177dd5f",
+     "textHash": 1249601238,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 6.08,
+       "text": "둘은 \"하나, 둘, 셋!\" 하고 한 칸씩 건넜어요."
+      },
+      {
+       "start": 6.03,
+       "end": 10.21,
+       "text": "마지막 돌을 폴짝 밟자 눈앞이 환해졌어요."
+      },
+      {
+       "start": 10.21,
+       "end": 15.38,
+       "text": "호수 위에서 반딧불이들이 반짝반짝 춤을 추고 있었어요."
+      }
+     ]
+    },
+    "8": {
+     "file": "files/b0000001-5b00-4c00-8000-000000000011/page-08.mp3",
+     "duration": 17.8,
+     "hash": "35e60f49a2b8",
+     "textHash": 3099569155,
+     "cues": [
+      {
+       "start": 0.45,
+       "end": 4.76,
+       "text": "단풍이는 호수 앞에서 조용히 소원을 빌었어요."
+      },
+      {
+       "start": 4.71,
+       "end": 7.62,
+       "text": "씩씩하게 자라게 해 주세요."
+      },
+      {
+       "start": 7.62,
+       "end": 17.13,
+       "text": "좋은 친구랑 오래오래 함께하게 해 주세요.\" 돌아오는 길, 반딧불 하나가 단풍이의 목도리 위에 살포시 내려앉았어요."
+      }
+     ]
+    }
+   },
+   "voice": "ko-KR-SunHiNeural"
   }
  }
 }

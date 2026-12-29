@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import { FlatList, ScrollView, type FlatListProps, type ScrollViewProps } from 'react-native';
+import { FlatList, ScrollView, View, type FlatListProps, type ScrollViewProps, type ViewProps } from 'react-native';
 
 /**
  * 표준 웹 스크롤 구조
@@ -22,4 +22,10 @@ export function Scroll({ contentContainerStyle, ...rest }: ScrollViewProps) {
 export function List<T>({ contentContainerStyle, ...rest }: FlatListProps<T>) {
   const wrap = useWrap();
   return <FlatList {...rest} contentContainerStyle={wrap ? [contentContainerStyle, wrap] : contentContainerStyle} />;
+}
+
+/** 스크롤 밖에 놓이는 머리글(검색창·필터 등)을 스크롤 안쪽 내용과 같은 폭·같은 가운데 정렬로 맞춘다 */
+export function Bounded({ style, ...rest }: ViewProps) {
+  const wrap = useWrap();
+  return <View {...rest} style={wrap ? [wrap, style] : style} />;
 }

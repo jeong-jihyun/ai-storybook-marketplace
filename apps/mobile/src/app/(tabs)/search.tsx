@@ -12,7 +12,7 @@ import { useDebounced } from '../../hooks/useDebounced';
 import { useRecentSearch } from '../../store/recent-search';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, fonts, MIN_TOUCH, radius, space, type as t } from '../../theme';
-import { List } from '../../components/Scroll';
+import { Bounded, List } from '../../components/Scroll';
 
 const SUGGESTIONS = ['토끼', '바다', '잠', '친구', '양치', '무지개'];
 
@@ -38,7 +38,7 @@ export default function Search() {
 
   return (
     <Screen>
-      <View style={styles.top}>
+      <Bounded style={styles.top}>
         <Text style={t.display} accessibilityRole="header">검색</Text>
         <View style={styles.box}>
           <Ionicons name="search" size={20} color={colors.inkMute} />
@@ -60,10 +60,10 @@ export default function Search() {
             </Pressable>
           ) : null}
         </View>
-      </View>
+      </Bounded>
 
       {!term ? (
-        <View style={{ paddingHorizontal: space.xl }}>
+        <Bounded style={{ paddingHorizontal: space.xl }}>
           {recent.terms.length ? (
             <>
               <View style={styles.rowBetween}>
@@ -94,7 +94,7 @@ export default function Search() {
               </Pressable>
             ))}
           </View>
-        </View>
+        </Bounded>
       ) : isError ? (
         <ErrorView message={error?.message} onRetry={refetch} />
       ) : !data ? (

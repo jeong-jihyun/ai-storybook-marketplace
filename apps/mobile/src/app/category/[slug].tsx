@@ -10,7 +10,7 @@ import { EmptyView, ErrorView, Loading } from '../../components/States';
 import { isSort, SORT_OPTIONS, useBookList, useCategories } from '../../hooks/queries';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, space, type as t } from '../../theme';
-import { List } from '../../components/Scroll';
+import { Bounded, List } from '../../components/Scroll';
 
 export default function CategoryList() {
   const params = useLocalSearchParams<{ slug: string; sort?: string; age?: string }>();
@@ -29,9 +29,9 @@ export default function CategoryList() {
   return (
     <Screen edges={[]}>
       <Stack.Screen options={{ title }} />
-      <View style={{ paddingTop: space.sm }}>
+      <Bounded style={{ paddingTop: space.sm }}>
         <Chips options={SORT_OPTIONS} value={sort} onChange={setSort} />
-      </View>
+      </Bounded>
       {query.isLoading ? (
         <Loading />
       ) : query.isError ? (

@@ -21,12 +21,13 @@ type Item = { kind: 'page'; page: BookPage } | { kind: 'end' };
  * 손가락으로 옆으로 넘기거나 아래 화살표로 넘긴다. 마지막 장 뒤에 endCard 를 보여 준다.
  * 읽어주기: 낭독 음성 + 그림 전체 움직임 + 읽는 문장 따라가는 자막 (재생 위치가 기준 시계).
  */
-export function PageReader({ pages, totalPages, caption, endLabel, endCard, motion }: { pages: BookPage[]; totalPages: number; caption: (page: number) => string; endLabel: string; endCard: ReactNode; motion?: MotionSettings }) {
+export function PageReader({ pages, totalPages, caption, endLabel, endCard, motion, startIndex, onIndex }: { pages: BookPage[]; totalPages: number; caption: (page: number) => string; endLabel: string; endCard: ReactNode; motion?: MotionSettings; startIndex?: number; onIndex?: (index: number, pageCount: number) => void }) {
   const [size, setSize] = useState({ width: 0, height: 0 });
   const width = size.width;
   // 가로(넓고 낮은 화면): 그림 왼쪽 · 글 오른쪽
   const side = size.width > size.height * 1.15 && size.width >= 560;
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(startIndex ?? 0);
+  useEffect(() => onIndex?.(index, pages.length), [index]); // eslint-disable-line react-hooks/exhaustive-deps
   const kind = motion?.transition ?? 'slide';
   // 전체화면 (그림 가득 + 자막): 위·아래 메뉴를 숨기고, 화면을 누르면 조작 버튼이 나타난다
   const [full, setFull] = useState(false);

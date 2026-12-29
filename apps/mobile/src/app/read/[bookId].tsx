@@ -9,6 +9,7 @@ import { EmptyView, ErrorView, Loading } from '../../components/States';
 import { useOwnedPages } from '../../hooks/queries';
 import { ApiRequestError } from '../../services/api';
 import { useSession } from '../../store/session';
+import { useReading, useReadingStore } from '../../store/reading';
 import { colors, type as t } from '../../theme';
 
 export default function ReadScreen() {
@@ -16,6 +17,7 @@ export default function ReadScreen() {
   const router = useRouter();
   const loggedIn = useSession((s) => !!s.user);
   const q = useOwnedPages(bookId);
+  const reading = useReading();
 
   if (!loggedIn) {
     return (
@@ -26,7 +28,7 @@ export default function ReadScreen() {
       </Screen>
     );
   }
-  if (q.isLoading) return <Screen edges={[]}><Loading /></Screen>;
+  if (q.isLoading || !reading.uid) return <Screen edges={[]}><Loading /></Screen>;
   if (q.isError || !q.data) {
     const locked = q.error instanceof ApiRequestError && q.error.code === 'PURCHASE_REQUIRED';
     return (
@@ -54,6 +56,15 @@ export default function ReadScreen() {
         caption={() => ''}
         endLabel="끝"
         motion={q.data.motion}
+        startIndex={(() => {
+          const p = reading.progress.find((x) => x.id === bookId);
+          return p && p.page >= 1 && p.page < q.data.pages.length ? p.page - 1 : 0;
+        })()}
+        onIndex={(i, n) => {
+          const st = useReadingStore.getState();
+          if (i >= n) st.finish(bookId, n);
+          else if (i > 0 || st.progress.some((x) => x.id === bookId)) st.setProgress(bookId, i + 1, n);
+        }}
         endCard={
           <>
             <Text style={{ fontSize: 56 }}>🌟</Text>

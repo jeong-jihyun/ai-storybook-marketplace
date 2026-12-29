@@ -18,6 +18,11 @@ import { useLayout } from '../../../hooks/useLayout';
 import { resolveAsset } from '../../../services/api';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../../../theme';
 import { Scroll } from '../../../components/Scroll';
+import { SimilarShelf } from '../../../components/Shelves';
+import { useCategories } from '../../../hooks/queries';
+import { readMinutes } from '../../../services/format';
+import { useReading } from '../../../store/reading';
+import Ionicons from '@expo/vector-icons/Ionicons';
 
 export default function BookDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -30,6 +35,8 @@ export default function BookDetailScreen() {
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const book = useBookForUser(id);
   const preview = usePreview(id);
+  const cats = useCategories();
+  const reading = useReading();
 
   if (book.isLoading) return <Screen edges={[]}><Loading /></Screen>;
   if (book.isError || !book.data) {
@@ -77,20 +84,52 @@ export default function BookDetailScreen() {
             <Tag key={c.id} label={c.name} />
           ))}
         </View>
-        <Text style={[t.display, { fontSize: 26 }]} accessibilityRole="header">
-          {b.title}
-        </Text>
+        <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: space.sm }}>
+          <Text style={[t.display, { fontSize: 26, flex: 1 }]} accessibilityRole="header">
+            {b.title}
+          </Text>
+          <Pressable
+            onPress={() => reading.toggleFav(b.id)}
+            hitSlop={10}
+            accessibilityRole="button"
+            accessibilityState={{ selected: reading.favs.includes(b.id) }}
+            accessibilityLabel={reading.favs.includes(b.id) ? '찜 해제' : '찜하기'}
+            style={styles.heart}
+          >
+            <Ionicons name={reading.favs.includes(b.id) ? 'heart' : 'heart-outline'} size={26} color={reading.favs.includes(b.id) ? colors.primary : colors.inkMute} />
+          </Pressable>
+        </View>
 
         <View style={[styles.facts, shadow]}>
           <Fact label="권장 연령" value={`${b.ageMin}~${b.ageMax}세`} />
           <View style={styles.divider} />
           <Fact label="분량" value={`${b.pageCount}쪽`} />
           <View style={styles.divider} />
+          <Fact label="읽는 시간" value={`약 ${readMinutes(b.pageCount)}분`} />
+          <View style={styles.divider} />
           <Fact label="무료 미리보기" value={`${b.previewPages}쪽`} />
         </View>
 
         <Text style={[t.section, styles.h]}>이런 이야기예요</Text>
         <Text style={t.body}>{b.description}</Text>
+
+        {b.categories.length ? (
+          <>
+            <Text style={[t.section, styles.h]}>이 이야기가 키워 주는 마음</Text>
+            {b.categories.map((c) => {
+              const full = cats.data?.find((x) => x.slug === c.slug);
+              return (
+                <View key={c.id} style={styles.mind}>
+                  <Text style={{ fontSize: 26 }}>{full?.emoji ?? '✨'}</Text>
+                  <View style={{ flex: 1 }}>
+                    <Text style={t.cardTitle}>{c.name}</Text>
+                    {full?.description ? <Text style={t.caption}>{full.description}</Text> : null}
+                  </View>
+                </View>
+              );
+            })}
+          </>
+        ) : null}
 
         <View style={[styles.tags, { marginTop: space.md }]}>
           {b.keywords.map((k) => (
@@ -112,6 +151,8 @@ export default function BookDetailScreen() {
             </Pressable>
           ))}
         </ScrollView>
+
+        {b.categories[0] ? <SimilarShelf slug={b.categories[0].slug} exclude={b.id} /> : null}
 
         <View style={styles.trust}>
           <Text style={styles.trustTitle}>🛡️ 안심하고 읽어요</Text>
@@ -193,6 +234,8 @@ const styles = StyleSheet.create({
   facts: { flexDirection: 'row', backgroundColor: colors.surface, borderRadius: radius.lg, paddingVertical: space.lg, marginTop: space.md },
   divider: { width: 1, backgroundColor: colors.line },
   h: { marginTop: space.xl },
+  heart: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surface },
+  mind: { flexDirection: 'row', gap: space.md, alignItems: 'center', padding: space.md, marginTop: space.sm, borderRadius: radius.md, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.line },
   keyword: { fontFamily: fonts.body, fontSize: 14, color: '#1F6E99' },
   previewHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: space.xl, marginBottom: space.sm },
   thumb: { width: 168, height: 126, borderRadius: radius.md, backgroundColor: colors.surfaceWarm },

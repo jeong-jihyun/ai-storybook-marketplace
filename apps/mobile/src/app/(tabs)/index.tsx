@@ -2,7 +2,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { BookSummary } from '@storybook/shared-types';
 import { useRouter } from 'expo-router';
-import { FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { AgeBadge, Tag } from '../../components/Badges';
 import { BookCard, BookRow } from '../../components/BookCard';
 import { Cover } from '../../components/Cover';
@@ -14,19 +14,7 @@ import { useHome } from '../../hooks/queries';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../../theme';
 import { Scroll } from '../../components/Scroll';
-
-function Rail({ books }: { books: BookSummary[] }) {
-  return (
-    <FlatList
-      horizontal
-      data={books}
-      keyExtractor={(b) => b.id}
-      renderItem={({ item }) => <BookCard book={item} width={128} />}
-      showsHorizontalScrollIndicator={false}
-      contentContainerStyle={{ paddingHorizontal: space.xl, gap: space.lg }}
-    />
-  );
-}
+import { AgeShelf, ContinueShelf, Rail, TopicShelves } from '../../components/Shelves';
 
 export default function Home() {
   const router = useRouter();
@@ -76,6 +64,8 @@ export default function Home() {
           </Pressable>
         ) : null}
 
+        <ContinueShelf />
+
         <View style={{ paddingHorizontal: space.xl, marginTop: space.lg }}>
           <SubscriptionBanner />
         </View>
@@ -99,6 +89,8 @@ export default function Home() {
             ))}
           </ScrollView>
         </View>
+
+        <AgeShelf />
 
         <View style={styles.section}>
           <SectionHeader title="골라 봤어요" emoji="✨" />
@@ -128,6 +120,8 @@ export default function Home() {
           />
           <Rail books={data.latest} />
         </View>
+
+        <TopicShelves />
       </Scroll>
     </Screen>
   );

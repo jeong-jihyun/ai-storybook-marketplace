@@ -1,6 +1,7 @@
 import type { BookSummary } from '@storybook/shared-types';
 import { useRouter } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { readMinutes } from '../services/format';
 import { colors, space, type as t, won } from '../theme';
 import { AgeBadge } from './Badges';
 import { Cover } from './Cover';
@@ -46,7 +47,7 @@ export function BookRow({ book, rank, half }: { book: BookSummary; rank?: number
           {book.title}
         </Text>
         <Text style={t.caption} numberOfLines={1}>
-          {book.categories.map((c) => c.name).join(' · ')} · {book.pageCount}쪽
+          {book.categories.map((c) => c.name).join(' · ')} · {book.pageCount}쪽 · 약 {readMinutes(book.pageCount)}분
         </Text>
         <View style={styles.row}>
           <AgeBadge min={book.ageMin} max={book.ageMax} />

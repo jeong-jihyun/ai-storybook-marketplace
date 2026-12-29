@@ -2,7 +2,6 @@
 import { useRouter } from 'expo-router';
 import { FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Button } from '../../components/Button';
-import { ComingSoon } from '../../components/ComingSoon';
 import { Cover } from '../../components/Cover';
 import { LoginPrompt } from '../../components/LoginPrompt';
 import { SubscriptionBanner } from '../../components/SubscriptionBanner';
@@ -13,11 +12,19 @@ import { useSession } from '../../store/session';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, radius, space, type as t } from '../../theme';
 import { List, Scroll } from '../../components/Scroll';
+import { ContinueShelf, Rail } from '../../components/Shelves';
+import { useBookList } from '../../hooks/queries';
+import { useReading } from '../../store/reading';
+import { SectionHeader } from '../../components/SectionHeader';
 
 export default function Library() {
   const router = useRouter();
   const user = useSession((s) => s.user);
   const lib = useLibrary();
+  const reading = useReading();
+  const all = useBookList(undefined, 'latest');
+  const favBooks = (all.data?.pages.flatMap((p) => p.items) ?? []).filter((b) => reading.favs.includes(b.id));
+  const doneIds = new Set(reading.done.map((d) => d.id));
   const layout = useLayout();
   const cols = layout.gridColumns(space.lg, space.xl);
   const cardW = Math.floor((layout.listWidth - space.xl * 2 - space.lg * (cols - 1)) / cols);
@@ -52,6 +59,9 @@ export default function Library() {
             <View style={{ marginTop: space.sm }}>
               <SubscriptionBanner compact />
             </View>
+            <View style={{ marginHorizontal: -space.xl }}>
+              <ContinueShelf compact />
+            </View>
           </View>
         }
         renderItem={({ item }) => (
@@ -65,7 +75,7 @@ export default function Library() {
             <Text style={t.cardTitle} numberOfLines={2}>
               {item.book.title}
             </Text>
-            <Text style={[t.caption, { color: colors.primaryText }]}>📖 읽기{item.source === 'SUBSCRIPTION' ? ' · 소장권' : ''}</Text>
+            <Text style={[t.caption, { color: colors.primaryText }]}>{doneIds.has(item.book.id) ? '✅ 다 읽었어요' : '📖 읽기'}{item.source === 'SUBSCRIPTION' ? ' · 소장권' : ''}</Text>
           </Pressable>
         )}
         ListEmptyComponent={
@@ -81,13 +91,9 @@ export default function Library() {
           </View>
         }
         ListFooterComponent={
-          <View style={{ marginTop: space.lg }}>
-            <ComingSoon
-              items={[
-                { emoji: '🔖', title: '이어 읽기', desc: '마지막으로 읽던 쪽부터 다시 시작' },
-                { emoji: '💛', title: '찜 목록', desc: '읽고 싶은 책을 모아 두기' },
-              ]}
-            />
+          <View style={{ marginTop: space.lg, marginHorizontal: -space.xl }}>
+            <SectionHeader title="찜한 책" emoji="💛" />
+            {favBooks.length ? <Rail books={favBooks} /> : <Text style={[t.caption, { paddingHorizontal: space.xl }]}>책 소개 화면에서 하트를 누르면 여기에 모여요.</Text>}
           </View>
         }
       />

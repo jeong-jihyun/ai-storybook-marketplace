@@ -13,11 +13,16 @@ import { api } from '../../services/api';
 import { useSession } from '../../store/session';
 import { colors, radius, space, type as t } from '../../theme';
 import { Scroll } from '../../components/Scroll';
+import { BADGES, doneThisMonth, useReading } from '../../store/reading';
+import { readMinutes } from '../../services/format';
+import { Pressable } from 'react-native';
 
 export default function My() {
   const router = useRouter();
   const qc = useQueryClient();
   const user = useSession((s) => s.user);
+  const reading = useReading();
+  const month = doneThisMonth(reading.done);
   const [notice, setNotice] = useState<null | 'restore' | 'logout'>(null);
 
   // 서버가 아는 최신 내 정보로 맞춘다 (예: 관리자로 지정된 뒤에도 다시 로그인하지 않고 메뉴가 보이게)
@@ -56,6 +61,37 @@ export default function My() {
                 <Text style={t.caption}>{user.email}</Text>
               </View>
             </View>
+            <Text style={[t.section, { marginTop: space.sm }]}>우리 아이 읽기 기록</Text>
+            <View style={styles.stats}>
+              <Stat n={`${reading.done.length}권`} label="다 읽은 책" />
+              <Stat n={`${reading.pagesRead}쪽`} label="읽은 쪽수" />
+              <Stat n={`약 ${readMinutes(reading.pagesRead)}분`} label="읽은 시간" />
+            </View>
+            <View style={styles.goal}>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+                <Text style={t.cardTitle}>이번 달 목표 {month} / {reading.goal}권</Text>
+                <View style={{ flexDirection: 'row', gap: 6 }}>
+                  {[2, 4, 6].map((g) => (
+                    <Pressable key={g} onPress={() => reading.setGoal(g)} accessibilityRole="button" accessibilityState={{ selected: reading.goal === g }} accessibilityLabel={`월 ${g}권으로 정하기`} style={[styles.goalBtn, reading.goal === g && styles.goalOn]}>
+                      <Text style={[t.caption, reading.goal === g && { color: colors.white }]}>{g}권</Text>
+                    </Pressable>
+                  ))}
+                </View>
+              </View>
+              <View style={styles.bar}><View style={[styles.barOn, { width: `${Math.min(100, (month / reading.goal) * 100)}%` }]} /></View>
+            </View>
+            <View style={styles.badges}>
+              {BADGES.map((b) => {
+                const on = reading.done.length >= b.need;
+                return (
+                  <View key={b.need} style={[styles.badge, !on && { opacity: 0.35 }]}>
+                    <Text style={{ fontSize: 28 }}>{b.emoji}</Text>
+                    <Text style={[t.caption, { textAlign: 'center' }]}>{b.name}</Text>
+                  </View>
+                );
+              })}
+            </View>
+            <Text style={[t.caption]}>읽기 기록은 이 기기에 저장돼요.</Text>
             <Text style={[t.section, { marginTop: space.sm }]}>구매</Text>
             <MenuRow emoji="🎟️" title="소장권 구독" desc="매달 3권 소장 · 남은 소장권 · 해지" onPress={() => router.push('/subscription')} />
             <MenuRow emoji="🧾" title="주문·결제 내역" desc="구매한 동화와 결제 상태" onPress={() => router.push('/orders')} />
@@ -74,7 +110,6 @@ export default function My() {
         <Text style={[t.section, { marginTop: space.sm }]}>곧 열려요</Text>
         <ComingSoon
           items={[
-            { emoji: '🧒', title: '아이 독서 프로필', desc: '닉네임·연령대만 최소로 저장' },
             { emoji: '💬', title: '공지·문의·환불 안내', desc: '이용 안내와 1:1 문의' },
           ]}
         />
@@ -92,6 +127,23 @@ export default function My() {
   );
 }
 
+function Stat({ n, label }: { n: string; label: string }) {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', gap: 2 }}>
+      <Text style={[t.title, { fontSize: 20 }]}>{n}</Text>
+      <Text style={t.caption}>{label}</Text>
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
+  stats: { flexDirection: 'row', paddingVertical: space.lg, borderRadius: radius.lg, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.line },
+  goal: { padding: space.lg, gap: space.md, borderRadius: radius.lg, backgroundColor: colors.surfaceWarm },
+  goalBtn: { paddingHorizontal: 12, minHeight: 32, borderRadius: radius.pill, borderWidth: 1.5, borderColor: colors.line, justifyContent: 'center', backgroundColor: colors.surface },
+  goalOn: { backgroundColor: colors.primary, borderColor: colors.primary },
+  bar: { height: 10, borderRadius: 5, backgroundColor: colors.line, overflow: 'hidden' },
+  barOn: { height: 10, borderRadius: 5, backgroundColor: colors.primary },
+  badges: { flexDirection: 'row', gap: space.md },
+  badge: { flex: 1, alignItems: 'center', gap: 4, padding: space.md, borderRadius: radius.md, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.line },
   card: { flexDirection: 'row', alignItems: 'center', gap: space.lg, padding: space.xl, borderRadius: radius.lg, backgroundColor: colors.skySoft },
 });

@@ -15,7 +15,7 @@ import { Bounded, List } from '../../components/Scroll';
 export default function CategoryList() {
   const params = useLocalSearchParams<{ slug: string; sort?: string; age?: string }>();
   const slug = params.slug ?? 'all';
-  const age = params.age ? Number(params.age) : undefined;
+  const [age, setAge] = useState<number | undefined>(params.age ? Number(params.age) : undefined);
   const [sort, setSort] = useState<BookSort>(isSort(params.sort) ? params.sort : 'latest');
   const categories = useCategories();
   const cols = useLayout().listColumns;
@@ -31,6 +31,11 @@ export default function CategoryList() {
       <Stack.Screen options={{ title }} />
       <Bounded style={{ paddingTop: space.sm }}>
         <Chips options={SORT_OPTIONS} value={sort} onChange={setSort} />
+        <Chips
+          options={[{ value: 'any', label: '모든 나이' }, ...[3, 4, 5, 6, 7].map((a) => ({ value: String(a), label: `${a}세` }))]}
+          value={age ? String(age) : 'any'}
+          onChange={(v) => setAge(v === 'any' ? undefined : Number(v))}
+        />
       </Bounded>
       {query.isLoading ? (
         <Loading />

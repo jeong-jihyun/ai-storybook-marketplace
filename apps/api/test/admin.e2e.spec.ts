@@ -88,7 +88,7 @@ describe.each(targets)('관리자 콘텐츠 수정 (%s)', (_name, databaseUrl) =
 
   it('목록·상세: 모든 쪽과 설정이 들어 있다', async () => {
     const list = await api().get('/api/v1/admin/books').set(bearer(admin)).expect(200);
-    expect(list.body).toHaveLength(11);
+    expect(list.body).toHaveLength(12);
     const d = await api().get(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).expect(200);
     expect(d.body).toMatchObject({ id: TORI, status: 'PUBLISHED', pageCount: 8, previewPages: 3, narrationVoice: 'narrator', narrationRate: 0, motion: DEFAULT_MOTION_SETTINGS });
     expect(d.body.pages).toHaveLength(8);
@@ -156,7 +156,7 @@ describe.each(targets)('관리자 콘텐츠 수정 (%s)', (_name, databaseUrl) =
     await api().patch(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).send({ status: 'DRAFT' }).expect(200);
     await api().get(`/api/v1/books/${TORI}`).expect(404);
     const list = await api().get('/api/v1/books?limit=20').expect(200);
-    expect(list.body.total).toBe(10);
+    expect(list.body.total).toBe(11);
     const adminStill = await api().get(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).expect(200);
     expect(adminStill.body.status).toBe('DRAFT');
     await api().patch(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).send({ status: 'PUBLISHED' }).expect(200);
@@ -167,7 +167,7 @@ describe.each(targets)('관리자 콘텐츠 수정 (%s)', (_name, databaseUrl) =
     const r = await api().patch(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).send({ categorySlugs: ['nature'] }).expect(200);
     expect(r.body.categories.map((c: { slug: string }) => c.slug)).toEqual(['nature']);
     const cats = await api().get('/api/v1/categories').expect(200);
-    expect(cats.body.find((c: { slug: string }) => c.slug === 'nature').bookCount).toBe(5);
+    expect(cats.body.find((c: { slug: string }) => c.slug === 'nature').bookCount).toBe(6);
     await api().patch(`/api/v1/admin/books/${TORI}`).set(bearer(admin)).send({ categorySlugs: ['bedtime', 'adventure'] }).expect(200);
   });
 

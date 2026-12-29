@@ -27,21 +27,21 @@ describe.each(targets)('카탈로그 API (%s)', (_name, databaseUrl) => {
     const res = await api().get('/api/v1/categories').expect(200);
     expect(res.body).toHaveLength(5);
     expect(res.body[0]).toMatchObject({ slug: 'adventure', name: '용기와 모험', bookCount: 4 });
-    expect(res.body.find((c: { slug: string }) => c.slug === 'nature').bookCount).toBe(4);
+    expect(res.body.find((c: { slug: string }) => c.slug === 'nature').bookCount).toBe(5);
   });
 
   it('목록: 최신순 기본, 페이지네이션', async () => {
     const res = await api().get('/api/v1/books?limit=4').expect(200);
-    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 11, hasNext: true });
-    expect(res.body.items[0].title).toBe('꼬마 여우 단풍이의 반딧불 호수');
+    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 12, hasNext: true });
+    expect(res.body.items[0].title).toBe('꼬마 두더지 모모의 별빛 굴');
     const p3 = await api().get('/api/v1/books?limit=4&page=3').expect(200);
-    expect(p3.body.items).toHaveLength(3);
+    expect(p3.body.items).toHaveLength(4);
     expect(p3.body.hasNext).toBe(false);
   });
 
   it('목록: 카테고리·나이·가격 정렬 필터', async () => {
     const bedtime = await api().get('/api/v1/books?category=bedtime').expect(200);
-    expect(bedtime.body.total).toBe(2);
+    expect(bedtime.body.total).toBe(3);
     const age10 = await api().get('/api/v1/books?age=10').expect(200);
     expect(age10.body.items.map((b: { title: string }) => b.title)).toEqual(['무지개 다리 너머']);
     const cheap = await api().get('/api/v1/books?sort=price_asc').expect(200);

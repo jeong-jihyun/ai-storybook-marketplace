@@ -8,6 +8,7 @@ import { EmptyView, ErrorView, Loading } from '../../components/States';
 import { useAdminBooks } from '../../hooks/queries';
 import { useSession } from '../../store/session';
 import { colors, fonts, radius, space, type as t, won } from '../../theme';
+import { List } from '../../components/Scroll';
 
 export const ADMIN_STATUS: Record<string, { label: string; color: string; bg: string }> = {
   PUBLISHED: { label: '공개 중', color: colors.success, bg: '#E6F6E1' },
@@ -30,7 +31,7 @@ export default function AdminList() {
       ) : q.isError || !q.data ? (
         <ErrorView message={q.error?.message} onRetry={q.refetch} />
       ) : (
-        <FlatList
+        <List
           data={q.data}
           keyExtractor={(b) => b.id}
           contentContainerStyle={{ padding: space.xl, gap: space.md, paddingBottom: space.xxxl }}

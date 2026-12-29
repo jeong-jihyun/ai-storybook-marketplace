@@ -10,6 +10,7 @@ import { ApiRequestError, api } from '../services/api';
 import { safeNext } from '../services/nav';
 import { useSession } from '../store/session';
 import { colors, fonts, space, type as t } from '../theme';
+import { Scroll } from '../components/Scroll';
 
 export default function Login() {
   const { next } = useLocalSearchParams<{ next?: string }>();
@@ -40,7 +41,7 @@ export default function Login() {
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: '로그인' }} />
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg }} keyboardShouldPersistTaps="handled">
+        <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg }} keyboardShouldPersistTaps="handled">
           <Text style={{ fontSize: 48, textAlign: 'center' }}>🐰</Text>
           <Text style={[t.title, { textAlign: 'center' }]}>보호자 로그인</Text>
           <Text style={[t.caption, { textAlign: 'center', marginTop: -8 }]}>
@@ -64,7 +65,7 @@ export default function Login() {
           >
             <Text style={{ fontFamily: fonts.title, fontSize: 15, color: colors.primaryText }}>처음이신가요? 보호자 회원가입 ›</Text>
           </Pressable>
-        </ScrollView>
+        </Scroll>
       </KeyboardAvoidingView>
     </Screen>
   );

@@ -10,6 +10,7 @@ import { ApiRequestError, api } from '../services/api';
 import { useSession } from '../store/session';
 import { colors, radius, space, type as t } from '../theme';
 import { safeNext } from '../services/nav';
+import { Scroll } from '../components/Scroll';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PW_RE = /^(?=.*[A-Za-z])(?=.*\d).{8,64}$/;
@@ -67,7 +68,7 @@ export default function Signup() {
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: '보호자 회원가입' }} />
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
+        <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
           <View style={styles.notice}>
             <Text style={t.cardTitle}>👪 보호자가 가입해 주세요</Text>
             <Text style={t.caption}>아이 정보는 받지 않아요. 결제와 개인정보 변경은 보호자 PIN으로 한 번 더 확인해요.</Text>
@@ -87,7 +88,7 @@ export default function Signup() {
           <View style={{ flexDirection: 'row' }}>
             <Button label={busy ? '가입하는 중…' : '가입하기'} onPress={submit} disabled={busy} />
           </View>
-        </ScrollView>
+        </Scroll>
       </KeyboardAvoidingView>
     </Screen>
   );

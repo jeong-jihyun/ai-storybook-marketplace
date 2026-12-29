@@ -46,7 +46,7 @@ export default function ReadScreen() {
   }
 
   return (
-    <Screen edges={['bottom']}>
+    <Screen edges={['bottom']} contained>
       <Stack.Screen options={{ title: q.data.title }} />
       <PageReader
         pages={q.data.pages}

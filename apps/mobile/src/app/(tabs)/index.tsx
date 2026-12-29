@@ -13,6 +13,7 @@ import { ErrorView, Loading } from '../../components/States';
 import { useHome } from '../../hooks/queries';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../../theme';
+import { Scroll } from '../../components/Scroll';
 
 function Rail({ books }: { books: BookSummary[] }) {
   return (
@@ -38,7 +39,7 @@ export default function Home() {
   const hero = data.recommended[0];
   return (
     <Screen>
-      <ScrollView
+      <Scroll
         contentContainerStyle={{ paddingBottom: space.xxxl }}
         refreshControl={<RefreshControl refreshing={isRefetching} onRefresh={() => void refetch()} tintColor={colors.primary} />}
       >
@@ -127,7 +128,7 @@ export default function Home() {
           />
           <Rail books={data.latest} />
         </View>
-      </ScrollView>
+      </Scroll>
     </Screen>
   );
 }

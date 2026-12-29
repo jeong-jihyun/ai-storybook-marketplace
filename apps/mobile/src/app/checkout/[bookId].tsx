@@ -15,6 +15,7 @@ import { ApiRequestError, api } from '../../services/api';
 import { newIdempotencyKey } from '../../services/nav';
 import { useSession } from '../../store/session';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../../theme';
+import { Scroll } from '../../components/Scroll';
 
 export default function Checkout() {
   const { bookId } = useLocalSearchParams<{ bookId: string }>();
@@ -78,7 +79,7 @@ export default function Checkout() {
   return (
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: '주문 확인' }} />
-      <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.xl, paddingBottom: 140 }}>
+      <Scroll contentContainerStyle={{ padding: space.xl, gap: space.xl, paddingBottom: 140 }}>
         <View style={[styles.item, shadow]}>
           <Cover url={b.coverUrl} width={84} label={b.title} />
           <View style={{ flex: 1, gap: 6 }}>
@@ -103,7 +104,7 @@ export default function Checkout() {
           <Text style={t.caption}>• 지금은 테스트 결제라 실제로 돈이 나가지 않아요.</Text>
         </View>
         {error ? <Text style={[t.body, { color: colors.danger }]} accessibilityLiveRegion="polite">{error}</Text> : null}
-      </ScrollView>
+      </Scroll>
 
       <View style={styles.bar}>
         <Button label={busy ?? `보호자 확인 후 ${won(b.price)} 결제`} onPress={pay} disabled={!!busy || !b.purchasable} />

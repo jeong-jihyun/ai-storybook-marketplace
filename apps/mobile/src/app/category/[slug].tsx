@@ -10,6 +10,7 @@ import { EmptyView, ErrorView, Loading } from '../../components/States';
 import { isSort, SORT_OPTIONS, useBookList, useCategories } from '../../hooks/queries';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, space, type as t } from '../../theme';
+import { List } from '../../components/Scroll';
 
 export default function CategoryList() {
   const params = useLocalSearchParams<{ slug: string; sort?: string; age?: string }>();
@@ -36,7 +37,7 @@ export default function CategoryList() {
       ) : query.isError ? (
         <ErrorView message={query.error?.message} onRetry={query.refetch} />
       ) : (
-        <FlatList
+        <List
           data={items}
           keyExtractor={(b) => b.id}
           key={cols}

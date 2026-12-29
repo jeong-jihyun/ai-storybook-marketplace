@@ -17,6 +17,7 @@ import { api, ApiRequestError, resolveAsset } from '../../services/api';
 import { PICK_MESSAGE, pickImageBase64 } from '../../services/pickImage';
 import { useSession } from '../../store/session';
 import { colors, fonts, MIN_TOUCH, radius, space, type as t } from '../../theme';
+import { Scroll } from '../../components/Scroll';
 
 const STATUS_OPTIONS: { value: Extract<BookStatus, 'DRAFT' | 'PUBLISHED' | 'ARCHIVED'>; label: string }[] = [
   { value: 'PUBLISHED', label: '공개' },
@@ -178,7 +179,7 @@ export default function AdminEdit() {
   return (
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: book.title }} />
-      <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 120 }} keyboardShouldPersistTaps="handled">
+      <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 120 }} keyboardShouldPersistTaps="handled">
         <View style={styles.coverRow}>
           <Cover url={book.coverUrl} width={96} label={book.title} />
           <View style={{ flex: 1, gap: space.sm }}>
@@ -282,7 +283,7 @@ export default function AdminEdit() {
             </Pressable>
           )}
         </View>
-      </ScrollView>
+      </Scroll>
       <Notice visible={!!notice} emoji={notice?.emoji ?? ''} title={notice?.title ?? ''} message={notice?.message ?? ''} onClose={() => setNotice(null)} />
     </Screen>
   );

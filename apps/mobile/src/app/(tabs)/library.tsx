@@ -12,6 +12,7 @@ import { useLibrary } from '../../hooks/queries';
 import { useSession } from '../../store/session';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, radius, space, type as t } from '../../theme';
+import { List, Scroll } from '../../components/Scroll';
 
 export default function Library() {
   const router = useRouter();
@@ -24,10 +25,10 @@ export default function Library() {
   if (!user) {
     return (
       <Screen>
-        <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.xl }}>
+        <Scroll contentContainerStyle={{ padding: space.xl, gap: space.xl }}>
           <Text style={t.display} accessibilityRole="header">내 서재</Text>
           <LoginPrompt emoji="📚" title="로그인하면 내 서재가 열려요" desc="구매한 동화를 어느 기기에서든 끝까지 읽을 수 있어요." next="/library" />
-        </ScrollView>
+        </Scroll>
       </Screen>
     );
   }
@@ -36,7 +37,7 @@ export default function Library() {
 
   return (
     <Screen>
-      <FlatList
+      <List
         data={lib.data}
         keyExtractor={(x) => x.book.id}
         key={cols}

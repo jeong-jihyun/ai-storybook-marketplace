@@ -17,6 +17,7 @@ import { ApiRequestError, api } from '../../../services/api';
 import { useLayout } from '../../../hooks/useLayout';
 import { resolveAsset } from '../../../services/api';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../../../theme';
+import { Scroll } from '../../../components/Scroll';
 
 export default function BookDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -125,7 +126,7 @@ export default function BookDetailScreen() {
   );
 
   return (
-    <Screen edges={['bottom']}>
+    <Screen edges={['bottom']} contained>
       <Stack.Screen options={{ title: b.title }} />
       {landscape ? (
         // 가로: 표지 왼쪽 · 설명 오른쪽
@@ -133,17 +134,17 @@ export default function BookDetailScreen() {
           <View style={[styles.coverArea, styles.coverSide]}>
             <Cover url={b.coverUrl} width={Math.min(320, Math.max(160, (height - 220) * 0.75))} label={b.title} />
           </View>
-          <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 120 }}>
+          <Scroll style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 120 }}>
             {info}
-          </ScrollView>
+          </Scroll>
         </View>
       ) : (
-        <ScrollView contentContainerStyle={{ paddingBottom: 120 }}>
+        <Scroll contentContainerStyle={{ paddingBottom: 120 }}>
           <View style={styles.coverArea}>
             <Cover url={b.coverUrl} width={190} label={b.title} />
           </View>
           {info}
-        </ScrollView>
+        </Scroll>
       )}
 
       <View style={styles.bar}>

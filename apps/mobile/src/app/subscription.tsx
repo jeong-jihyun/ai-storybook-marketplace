@@ -15,6 +15,7 @@ import { ApiRequestError, api } from '../services/api';
 import { monthDay } from '../services/format';
 import { useSession } from '../store/session';
 import { colors, fonts, radius, shadow, space, type as t, won } from '../theme';
+import { Scroll } from '../components/Scroll';
 
 export default function SubscriptionScreen() {
   const router = useRouter();
@@ -151,10 +152,10 @@ export default function SubscriptionScreen() {
   return (
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: '소장권 구독' }} />
-      <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: space.xxxl }}>
+      <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: space.xxxl }}>
         {body}
         {error ? <Text style={[t.body, { color: colors.danger, textAlign: 'center' }]} accessibilityLiveRegion="polite">{error}</Text> : null}
-      </ScrollView>
+      </Scroll>
       {plan ? <TestStoreSheet visible={store} title={`${plan.name} (1개월)`} amount={plan.price} note="매달 자동 결제 · 언제든 해지할 수 있어요" onResult={(r) => void onStore(r)} /> : null}
       <Confirm
         visible={confirmCancel}

@@ -12,6 +12,7 @@ import { Screen } from '../../components/Screen';
 import { api } from '../../services/api';
 import { useSession } from '../../store/session';
 import { colors, radius, space, type as t } from '../../theme';
+import { Scroll } from '../../components/Scroll';
 
 export default function My() {
   const router = useRouter();
@@ -42,7 +43,7 @@ export default function My() {
 
   return (
     <Screen form>
-      <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: space.xxxl }}>
+      <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: space.xxxl }}>
         <Text style={t.display} accessibilityRole="header">마이</Text>
         {!user ? (
           <LoginPrompt emoji="🧸" title="둘러보기 중이에요" desc="로그인하면 동화를 사고, 내 서재에서 끝까지 읽을 수 있어요." next="/my" />
@@ -78,7 +79,7 @@ export default function My() {
           ]}
         />
         <Text style={[t.caption, { textAlign: 'center' }]}>앱 버전 {Constants.expoConfig?.version ?? '0.3.0'} · 구독·가로 화면</Text>
-      </ScrollView>
+      </Scroll>
       <Notice
         visible={notice === 'restore'}
         emoji="🔄"

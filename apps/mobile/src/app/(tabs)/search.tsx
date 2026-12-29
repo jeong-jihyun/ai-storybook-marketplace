@@ -12,6 +12,7 @@ import { useDebounced } from '../../hooks/useDebounced';
 import { useRecentSearch } from '../../store/recent-search';
 import { useLayout } from '../../hooks/useLayout';
 import { colors, fonts, MIN_TOUCH, radius, space, type as t } from '../../theme';
+import { List } from '../../components/Scroll';
 
 const SUGGESTIONS = ['토끼', '바다', '잠', '친구', '양치', '무지개'];
 
@@ -101,7 +102,7 @@ export default function Search() {
       ) : (
         <>
           <Chips options={SORT_OPTIONS} value={sort} onChange={setSort} />
-          <FlatList
+          <List
             data={data.items}
             keyExtractor={(b) => b.id}
             key={cols}

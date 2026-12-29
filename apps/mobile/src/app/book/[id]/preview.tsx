@@ -20,7 +20,7 @@ export default function PreviewScreen() {
   const owned = !!book.data?.owned;
 
   return (
-    <Screen edges={['bottom']}>
+    <Screen edges={['bottom']} contained>
       <Stack.Screen options={{ title: book.data?.title ?? '무료 미리보기' }} />
       <PageReader
         pages={p.pages}

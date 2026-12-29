@@ -12,6 +12,7 @@ import { Screen } from '../components/Screen';
 import { ApiRequestError, api } from '../services/api';
 import { useSession } from '../store/session';
 import { colors, radius, space, type as t } from '../theme';
+import { Scroll } from '../components/Scroll';
 
 const PW_RE = /^(?=.*[A-Za-z])(?=.*\d).{8,64}$/;
 
@@ -94,7 +95,7 @@ export default function Account() {
     <Screen edges={['bottom']} form>
       <Stack.Screen options={{ title: '계정 관리' }} />
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
+        <Scroll contentContainerStyle={{ padding: space.xl, gap: space.lg, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
           <Text style={t.caption}>바꿀 때마다 보호자 PIN으로 한 번 더 확인해요.</Text>
           <Section title="닉네임">
             <Field label="닉네임" value={nickname} onChangeText={setNickname} maxLength={30} />
@@ -118,7 +119,7 @@ export default function Account() {
             {note('out')}
             <Row><Button label="회원 탈퇴" variant="secondary" onPress={() => setConfirmWithdraw(true)} disabled={!!busy} /></Row>
           </Section>
-        </ScrollView>
+        </Scroll>
       </KeyboardAvoidingView>
       <Confirm
         visible={confirmWithdraw}

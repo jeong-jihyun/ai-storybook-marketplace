@@ -5,6 +5,7 @@ import { Screen } from '../../components/Screen';
 import { ErrorView, Loading } from '../../components/States';
 import { useCategories } from '../../hooks/queries';
 import { colors, fonts, MIN_TOUCH, radius, shadow, space, type as t } from '../../theme';
+import { Scroll } from '../../components/Scroll';
 
 const AGES = [3, 4, 5, 6, 7, 8, 9, 10];
 const TINTS = ['#FFF3DC', '#DDF1FD', '#E3F6DE', '#ECE8FB', '#FFF1C9'];
@@ -17,7 +18,7 @@ export default function Categories() {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: space.xl, paddingBottom: space.xxxl }}>
+      <Scroll contentContainerStyle={{ padding: space.xl, paddingBottom: space.xxxl }}>
         <Text style={t.display} accessibilityRole="header">카테고리</Text>
 
         <Text style={[t.section, styles.label]}>우리 아이 나이로 찾기</Text>
@@ -54,7 +55,7 @@ export default function Categories() {
             </Pressable>
           ))}
         </View>
-      </ScrollView>
+      </Scroll>
     </Screen>
   );
 }

@@ -26,17 +26,25 @@ export interface NarrationManifest {
 }
 
 async function fetchManifest(): Promise<{ manifest: NarrationManifest; base: string } | null> {
-  for (const base of BASES) {
-    try {
-      const res = await fetch(`${base}/manifest.json`);
-      if (!res.ok) continue;
-      const manifest = (await res.json()) as NarrationManifest;
-      if (manifest?.books) return { manifest, base };
-    } catch {
-      // 다음 주소로
-    }
+  // 두 주소를 함께 받아 책이 더 많이 들어 있는(= 더 새) 것을 쓴다.
+  // CDN 캐시가 옛 목록을 들고 있어도 새 동화의 목소리가 바로 나오게 하기 위해서다.
+  const got = await Promise.all(
+    BASES.map(async (base) => {
+      try {
+        const res = await fetch(`${base}/manifest.json`);
+        if (!res.ok) return null;
+        const manifest = (await res.json()) as NarrationManifest;
+        return manifest?.books ? { manifest, base } : null;
+      } catch {
+        return null;
+      }
+    }),
+  );
+  let best: { manifest: NarrationManifest; base: string } | null = null;
+  for (const g of got) {
+    if (g && (!best || Object.keys(g.manifest.books).length > Object.keys(best.manifest.books).length)) best = g;
   }
-  return null;
+  return best;
 }
 
 /** 음성이 아직 없거나 받을 수 없으면 null — 그때는 소리 없이(그림 움직임만) 동작한다 */

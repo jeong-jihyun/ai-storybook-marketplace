@@ -26,16 +26,16 @@ describe.each(targets)('카탈로그 API (%s)', (_name, databaseUrl) => {
   it('카테고리 5개와 권수', async () => {
     const res = await api().get('/api/v1/categories').expect(200);
     expect(res.body).toHaveLength(5);
-    expect(res.body[0]).toMatchObject({ slug: 'adventure', name: '용기와 모험', bookCount: 3 });
+    expect(res.body[0]).toMatchObject({ slug: 'adventure', name: '용기와 모험', bookCount: 4 });
     expect(res.body.find((c: { slug: string }) => c.slug === 'nature').bookCount).toBe(4);
   });
 
   it('목록: 최신순 기본, 페이지네이션', async () => {
     const res = await api().get('/api/v1/books?limit=4').expect(200);
-    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 10, hasNext: true });
-    expect(res.body.items[0].title).toBe('혼자서도 척척 곰돌이');
+    expect(res.body).toMatchObject({ page: 1, limit: 4, total: 11, hasNext: true });
+    expect(res.body.items[0].title).toBe('꼬마 여우 단풍이의 반딧불 호수');
     const p3 = await api().get('/api/v1/books?limit=4&page=3').expect(200);
-    expect(p3.body.items).toHaveLength(2);
+    expect(p3.body.items).toHaveLength(3);
     expect(p3.body.hasNext).toBe(false);
   });
 

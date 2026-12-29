@@ -234,4 +234,27 @@ INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000
 INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000010', 8, '"내일은 단추 잠그기에 도전해야지!" 혼자서도 척척 곰돌이 토토의 도전은 계속돼요.', 'books/b0000001-5b00-4c00-8000-000000000010/page-08.png')
   ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
 INSERT INTO book_categories (book_id, category_id) VALUES ('b0000001-5b00-4c00-8000-000000000010', '6f1c2a10-0001-4a00-8000-000000000005') ON CONFLICT DO NOTHING;
+INSERT INTO books (id, store_product_id, title, description, keywords, cover_image_key, price, age_min, age_max, page_count, preview_pages, sales_count, status, published_at)
+  VALUES ('b0000001-5b00-4c00-8000-000000000011', 'storybook_011', '꼬마 여우 단풍이의 반딧불 호수', '처음으로 혼자 길을 나선 꼬마 여우 단풍이는 숲에서 작은 친구를 만나요. 함께 징검다리를 건너 반딧불 호수에 닿는 따뜻한 용기 이야기.', ARRAY['여우', '반딧불', '호수', '친구', '용기']::text[], 'books/b0000001-5b00-4c00-8000-000000000011/cover.png', 3900, 4, 7, 8, 3, 0, 'PUBLISHED', '2026-12-29T20:00:00+09:00')
+  ON CONFLICT (id) DO UPDATE SET store_product_id = EXCLUDED.store_product_id, title = EXCLUDED.title, description = EXCLUDED.description, keywords = EXCLUDED.keywords, cover_image_key = EXCLUDED.cover_image_key,
+    price = EXCLUDED.price, age_min = EXCLUDED.age_min, age_max = EXCLUDED.age_max, page_count = EXCLUDED.page_count, preview_pages = EXCLUDED.preview_pages,
+    sales_count = EXCLUDED.sales_count, status = EXCLUDED.status, published_at = EXCLUDED.published_at, updated_at = NOW();
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 1, '해가 지는 숲속, 꼬마 여우 단풍이는 빨간 목도리를 꼭 여몄어요. 오늘은 처음으로 혼자서 반딧불 호수까지 가 보기로 했거든요. "할 수 있어. 나는 씩씩한 단풍이니까!"', 'books/b0000001-5b00-4c00-8000-000000000011/page-01.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 2, '숲길에 들어서자 나뭇잎이 사각사각 소리를 냈어요. 단풍이의 귀가 쫑긋 올라갔어요. 그런데 길 한가운데에 커다란 통나무가 떡하니 누워 있었어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-02.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 3, '단풍이는 통나무 위로 폴짝 뛰어 보았지만 앞발이 닿지 않았어요. "아이고, 어떻게 넘지?" 그때 통나무 밑에서 작은 소리가 들렸어요. "찍찍, 나 좀 도와줘!"', 'books/b0000001-5b00-4c00-8000-000000000011/page-03.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 4, '통나무 밑에는 아기 쥐 도리가 꼬리가 끼어 울상을 짓고 있었어요. 단풍이는 두 앞발로 통나무를 영차영차 밀었어요. 통나무가 조금 움직이자 도리가 쏙 빠져나왔어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-04.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 5, '"고마워, 단풍아! 내가 호수로 가는 지름길을 알아." 도리가 앞장서서 달렸어요. 둘은 이슬 맺힌 풀숲을 지나 징검다리 앞에 멈춰 섰어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-05.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 6, '징검다리 아래로 시냇물이 졸졸졸 흘렀어요. 단풍이는 무서워서 다리가 덜덜 떨렸어요. "하나, 둘, 셋 하고 같이 건너자." 도리가 단풍이의 앞발을 꼭 잡아 주었어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-06.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 7, '둘은 "하나, 둘, 셋!" 하고 한 칸씩 건넜어요. 마지막 돌을 폴짝 밟자 눈앞이 환해졌어요. 호수 위에서 반딧불이들이 반짝반짝 춤을 추고 있었어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-07.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_pages (book_id, page_number, content, image_key) VALUES ('b0000001-5b00-4c00-8000-000000000011', 8, '단풍이는 호수 앞에서 조용히 소원을 빌었어요. "씩씩하게 자라게 해 주세요. 좋은 친구랑 오래오래 함께하게 해 주세요." 돌아오는 길, 반딧불 하나가 단풍이의 목도리 위에 살포시 내려앉았어요.', 'books/b0000001-5b00-4c00-8000-000000000011/page-08.png')
+  ON CONFLICT (book_id, page_number) DO UPDATE SET content = EXCLUDED.content, image_key = EXCLUDED.image_key;
+INSERT INTO book_categories (book_id, category_id) VALUES ('b0000001-5b00-4c00-8000-000000000011', '6f1c2a10-0001-4a00-8000-000000000001') ON CONFLICT DO NOTHING;
+INSERT INTO book_categories (book_id, category_id) VALUES ('b0000001-5b00-4c00-8000-000000000011', '6f1c2a10-0001-4a00-8000-000000000002') ON CONFLICT DO NOTHING;
 COMMIT;

@@ -1,10 +1,45 @@
 {
   "categories": [
-    { "id": "6f1c2a10-0001-4a00-8000-000000000001", "slug": "adventure", "name": "용기와 모험", "description": "씩씩하게 한 걸음 내딛는 이야기", "emoji": "🧭", "sortOrder": 1 },
-    { "id": "6f1c2a10-0001-4a00-8000-000000000002", "slug": "friendship", "name": "우정과 나눔", "description": "함께라서 더 따뜻한 이야기", "emoji": "🤝", "sortOrder": 2 },
-    { "id": "6f1c2a10-0001-4a00-8000-000000000003", "slug": "nature", "name": "자연과 동물", "description": "숲·바다·하늘 친구들의 이야기", "emoji": "🌿", "sortOrder": 3 },
-    { "id": "6f1c2a10-0001-4a00-8000-000000000004", "slug": "bedtime", "name": "잠자리 동화", "description": "포근하게 잠드는 밤의 이야기", "emoji": "🌙", "sortOrder": 4 },
-    { "id": "6f1c2a10-0001-4a00-8000-000000000005", "slug": "habits", "name": "생활 습관", "description": "스스로 해내는 즐거운 습관 이야기", "emoji": "🪥", "sortOrder": 5 }
+    {
+      "id": "6f1c2a10-0001-4a00-8000-000000000001",
+      "slug": "adventure",
+      "name": "용기와 모험",
+      "description": "씩씩하게 한 걸음 내딛는 이야기",
+      "emoji": "🧭",
+      "sortOrder": 1
+    },
+    {
+      "id": "6f1c2a10-0001-4a00-8000-000000000002",
+      "slug": "friendship",
+      "name": "우정과 나눔",
+      "description": "함께라서 더 따뜻한 이야기",
+      "emoji": "🤝",
+      "sortOrder": 2
+    },
+    {
+      "id": "6f1c2a10-0001-4a00-8000-000000000003",
+      "slug": "nature",
+      "name": "자연과 동물",
+      "description": "숲·바다·하늘 친구들의 이야기",
+      "emoji": "🌿",
+      "sortOrder": 3
+    },
+    {
+      "id": "6f1c2a10-0001-4a00-8000-000000000004",
+      "slug": "bedtime",
+      "name": "잠자리 동화",
+      "description": "포근하게 잠드는 밤의 이야기",
+      "emoji": "🌙",
+      "sortOrder": 4
+    },
+    {
+      "id": "6f1c2a10-0001-4a00-8000-000000000005",
+      "slug": "habits",
+      "name": "생활 습관",
+      "description": "스스로 해내는 즐거운 습관 이야기",
+      "emoji": "🪥",
+      "sortOrder": 5
+    }
   ],
   "books": [
     {
@@ -12,10 +47,34 @@
       "storeProductId": "storybook_001",
       "title": "달빛 기차를 탄 토끼 토리",
       "description": "잠이 오지 않던 밤, 토끼 토리 앞에 달빛 기차가 멈춰 섰어요. 별 마을을 한 바퀴 돌며 마음이 스르르 편안해지는 잠자리 모험 이야기.",
-      "keywords": ["토끼", "기차", "달", "별", "잠"],
-      "price": 4900, "ageMin": 3, "ageMax": 6, "previewPages": 3, "salesCount": 1820,
-      "categorySlugs": ["bedtime", "adventure"], "publishedAt": "2026-10-02T09:00:00+09:00",
-      "art": { "scene": "night", "character": "rabbit", "color": "#F3E9DC", "accent": "#F7C948", "sky": ["#2B3A67", "#4B5D9A"], "ground": "#3E4F7A" },
+      "keywords": [
+        "토끼",
+        "기차",
+        "달",
+        "별",
+        "잠"
+      ],
+      "price": 4900,
+      "ageMin": 3,
+      "ageMax": 6,
+      "previewPages": 3,
+      "salesCount": 1820,
+      "categorySlugs": [
+        "bedtime",
+        "adventure"
+      ],
+      "publishedAt": "2026-10-02T09:00:00+09:00",
+      "art": {
+        "scene": "night",
+        "character": "rabbit",
+        "color": "#F3E9DC",
+        "accent": "#F7C948",
+        "sky": [
+          "#2B3A67",
+          "#4B5D9A"
+        ],
+        "ground": "#3E4F7A"
+      },
       "pages": [
         "보름달이 동그랗게 뜬 밤, 토끼 토리는 이불 속에서 눈만 깜빡깜빡했어요. \"오늘은 왜 이렇게 잠이 안 올까?\"",
         "그때 창밖에서 \"칙칙폭폭\" 작은 소리가 들렸어요. 은빛으로 반짝이는 달빛 기차가 토리네 마당에 멈춰 섰지 뭐예요.",
@@ -32,10 +91,33 @@
       "storeProductId": "storybook_002",
       "title": "구름 우체부 몽실이",
       "description": "하늘 마을의 막내 우체부 몽실이는 바람에 날아간 편지를 찾아 길을 나서요. 마음을 전하는 일이 얼마나 소중한지 알려 주는 따뜻한 우정 이야기.",
-      "keywords": ["구름", "편지", "우체부", "바람", "친구"],
-      "price": 3900, "ageMin": 4, "ageMax": 7, "previewPages": 3, "salesCount": 1340,
-      "categorySlugs": ["friendship"], "publishedAt": "2026-10-09T09:00:00+09:00",
-      "art": { "scene": "sky", "character": "cloud", "color": "#FFFFFF", "accent": "#FF8A65", "sky": ["#8EC5FC", "#E0F2FF"], "ground": "#BDE3C3" },
+      "keywords": [
+        "구름",
+        "편지",
+        "우체부",
+        "바람",
+        "친구"
+      ],
+      "price": 3900,
+      "ageMin": 4,
+      "ageMax": 7,
+      "previewPages": 3,
+      "salesCount": 1340,
+      "categorySlugs": [
+        "friendship"
+      ],
+      "publishedAt": "2026-10-09T09:00:00+09:00",
+      "art": {
+        "scene": "sky",
+        "character": "cloud",
+        "color": "#FFFFFF",
+        "accent": "#FF8A65",
+        "sky": [
+          "#8EC5FC",
+          "#E0F2FF"
+        ],
+        "ground": "#BDE3C3"
+      },
       "pages": [
         "하늘 마을에는 폭신폭신한 구름 우체부들이 살아요. 그중 가장 작은 우체부가 바로 몽실이예요.",
         "어느 날 아침, 몽실이는 커다란 편지 가방을 메고 첫 배달을 나섰어요. \"오늘은 혼자서도 잘할 수 있어!\"",
@@ -52,10 +134,33 @@
       "storeProductId": "storybook_003",
       "title": "용감한 꼬마 거북 바다",
       "description": "모래사장에서 태어난 꼬마 거북 바다는 처음으로 넓은 바다를 향해 나아가요. 무서워도 한 걸음씩 나아가는 용기를 배우는 이야기.",
-      "keywords": ["거북", "바다", "용기", "파도"],
-      "price": 4900, "ageMin": 4, "ageMax": 8, "previewPages": 3, "salesCount": 1610,
-      "categorySlugs": ["adventure", "nature"], "publishedAt": "2026-10-15T09:00:00+09:00",
-      "art": { "scene": "sea", "character": "turtle", "color": "#7BC67E", "accent": "#FFD166", "sky": ["#FFE5B4", "#BEE7F5"], "ground": "#F4D9A6" },
+      "keywords": [
+        "거북",
+        "바다",
+        "용기",
+        "파도"
+      ],
+      "price": 4900,
+      "ageMin": 4,
+      "ageMax": 8,
+      "previewPages": 3,
+      "salesCount": 1610,
+      "categorySlugs": [
+        "adventure",
+        "nature"
+      ],
+      "publishedAt": "2026-10-15T09:00:00+09:00",
+      "art": {
+        "scene": "sea",
+        "character": "turtle",
+        "color": "#7BC67E",
+        "accent": "#FFD166",
+        "sky": [
+          "#FFE5B4",
+          "#BEE7F5"
+        ],
+        "ground": "#F4D9A6"
+      },
       "pages": [
         "따뜻한 모래 속에서 \"톡!\" 하고 알껍데기가 깨졌어요. 꼬마 거북 바다가 세상에 처음 고개를 내밀었어요.",
         "저 멀리 반짝이는 바다가 보였어요. \"우와, 저기가 우리 집이래!\" 하지만 바다까지는 아주 멀어 보였어요.",
@@ -72,10 +177,34 @@
       "storeProductId": "storybook_004",
       "title": "도토리 나눔 대작전",
       "description": "겨울을 앞두고 도토리를 잔뜩 모은 다람쥐 도도. 배고픈 친구들을 만나며 나누면 더 커지는 기쁨을 알게 되는 이야기.",
-      "keywords": ["다람쥐", "도토리", "나눔", "겨울", "숲"],
-      "price": 3900, "ageMin": 3, "ageMax": 6, "previewPages": 3, "salesCount": 1190,
-      "categorySlugs": ["friendship", "nature"], "publishedAt": "2026-10-20T09:00:00+09:00",
-      "art": { "scene": "forest", "character": "squirrel", "color": "#C8814A", "accent": "#E76F51", "sky": ["#FFD9A0", "#FFF3DC"], "ground": "#9CC17A" },
+      "keywords": [
+        "다람쥐",
+        "도토리",
+        "나눔",
+        "겨울",
+        "숲"
+      ],
+      "price": 3900,
+      "ageMin": 3,
+      "ageMax": 6,
+      "previewPages": 3,
+      "salesCount": 1190,
+      "categorySlugs": [
+        "friendship",
+        "nature"
+      ],
+      "publishedAt": "2026-10-20T09:00:00+09:00",
+      "art": {
+        "scene": "forest",
+        "character": "squirrel",
+        "color": "#C8814A",
+        "accent": "#E76F51",
+        "sky": [
+          "#FFD9A0",
+          "#FFF3DC"
+        ],
+        "ground": "#9CC17A"
+      },
       "pages": [
         "가을 숲에 도토리가 우수수 떨어졌어요. 다람쥐 도도는 볼이 빵빵해지도록 도토리를 모았어요.",
         "\"이만큼이면 겨울 내내 배부르겠지?\" 도도의 나무 구멍 창고는 도토리로 꽉 찼어요.",
@@ -92,10 +221,32 @@
       "storeProductId": "storybook_005",
       "title": "반짝반짝 이 닦기 왕국",
       "description": "이 닦기가 귀찮은 아기 곰 뭉치가 꿈속에서 '반짝반짝 왕국'을 여행해요. 양치 습관을 즐겁게 익히는 생활 습관 동화.",
-      "keywords": ["양치", "이 닦기", "습관", "곰"],
-      "price": 2900, "ageMin": 3, "ageMax": 5, "previewPages": 2, "salesCount": 2050,
-      "categorySlugs": ["habits"], "publishedAt": "2026-10-23T09:00:00+09:00",
-      "art": { "scene": "garden", "character": "bear", "color": "#B08968", "accent": "#4CC9F0", "sky": ["#CDEFFF", "#F6FBFF"], "ground": "#A7D7A9" },
+      "keywords": [
+        "양치",
+        "이 닦기",
+        "습관",
+        "곰"
+      ],
+      "price": 2900,
+      "ageMin": 3,
+      "ageMax": 5,
+      "previewPages": 2,
+      "salesCount": 2050,
+      "categorySlugs": [
+        "habits"
+      ],
+      "publishedAt": "2026-10-23T09:00:00+09:00",
+      "art": {
+        "scene": "garden",
+        "character": "bear",
+        "color": "#B08968",
+        "accent": "#4CC9F0",
+        "sky": [
+          "#CDEFFF",
+          "#F6FBFF"
+        ],
+        "ground": "#A7D7A9"
+      },
       "pages": [
         "\"이 닦기 싫어!\" 아기 곰 뭉치는 칫솔을 쏙 숨기고 이불 속으로 들어갔어요.",
         "그날 밤 꿈속에서 뭉치는 하얗게 반짝이는 성문 앞에 서 있었어요. 여기는 반짝반짝 이 닦기 왕국이래요.",
@@ -112,10 +263,32 @@
       "storeProductId": "storybook_006",
       "title": "눈사람 포포의 첫 봄",
       "description": "봄이 오면 녹아 버릴까 걱정하는 눈사람 포포. 계절이 바뀌는 자연의 흐름과 이별 뒤에 오는 새로운 만남을 담은 이야기.",
-      "keywords": ["눈사람", "봄", "계절", "눈"],
-      "price": 4900, "ageMin": 5, "ageMax": 9, "previewPages": 3, "salesCount": 870,
-      "categorySlugs": ["nature"], "publishedAt": "2026-10-28T09:00:00+09:00",
-      "art": { "scene": "snow", "character": "snowman", "color": "#FFFFFF", "accent": "#EF476F", "sky": ["#DCEBFA", "#F7FBFF"], "ground": "#FFFFFF" },
+      "keywords": [
+        "눈사람",
+        "봄",
+        "계절",
+        "눈"
+      ],
+      "price": 4900,
+      "ageMin": 5,
+      "ageMax": 9,
+      "previewPages": 3,
+      "salesCount": 870,
+      "categorySlugs": [
+        "nature"
+      ],
+      "publishedAt": "2026-10-28T09:00:00+09:00",
+      "art": {
+        "scene": "snow",
+        "character": "snowman",
+        "color": "#FFFFFF",
+        "accent": "#EF476F",
+        "sky": [
+          "#DCEBFA",
+          "#F7FBFF"
+        ],
+        "ground": "#FFFFFF"
+      },
       "pages": [
         "하얀 눈이 펑펑 내린 날, 아이들이 동그란 눈사람을 만들었어요. 이름은 포포였어요.",
         "포포는 매일 아이들과 눈싸움을 하며 즐겁게 지냈어요. 빨간 목도리가 포포의 자랑이었지요.",
@@ -132,10 +305,33 @@
       "storeProductId": "storybook_007",
       "title": "별을 세는 부엉이",
       "description": "밤마다 별을 세다가 늘 숫자를 잊어버리는 아기 부엉이 부부. 천천히 숫자를 세며 마음을 가라앉히는 잠자리 동화.",
-      "keywords": ["부엉이", "별", "숫자", "밤", "잠"],
-      "price": 3900, "ageMin": 3, "ageMax": 7, "previewPages": 3, "salesCount": 1450,
-      "categorySlugs": ["bedtime"], "publishedAt": "2026-11-02T09:00:00+09:00",
-      "art": { "scene": "night", "character": "owl", "color": "#8D6E63", "accent": "#FFE066", "sky": ["#1F2A4D", "#36477A"], "ground": "#2E3B5E" },
+      "keywords": [
+        "부엉이",
+        "별",
+        "숫자",
+        "밤",
+        "잠"
+      ],
+      "price": 3900,
+      "ageMin": 3,
+      "ageMax": 7,
+      "previewPages": 3,
+      "salesCount": 1450,
+      "categorySlugs": [
+        "bedtime"
+      ],
+      "publishedAt": "2026-11-02T09:00:00+09:00",
+      "art": {
+        "scene": "night",
+        "character": "owl",
+        "color": "#8D6E63",
+        "accent": "#FFE066",
+        "sky": [
+          "#1F2A4D",
+          "#36477A"
+        ],
+        "ground": "#2E3B5E"
+      },
       "pages": [
         "깊은 숲속 커다란 참나무에 아기 부엉이 부부가 살았어요. 부부는 밤하늘 별 세기를 가장 좋아했어요.",
         "\"하나, 둘, 셋… 어? 어디까지 셌더라?\" 부부는 매일 밤 숫자를 잊어버렸어요.",
@@ -152,10 +348,32 @@
       "storeProductId": "storybook_008",
       "title": "꿀벌 윙윙이의 정원",
       "description": "시들어 가는 정원을 살리기 위해 꽃가루를 나르는 꿀벌 윙윙이. 작은 존재가 자연에 얼마나 큰 힘이 되는지 알려 주는 이야기.",
-      "keywords": ["꿀벌", "꽃", "정원", "자연"],
-      "price": 3900, "ageMin": 4, "ageMax": 8, "previewPages": 3, "salesCount": 980,
-      "categorySlugs": ["nature"], "publishedAt": "2026-11-06T09:00:00+09:00",
-      "art": { "scene": "garden", "character": "bee", "color": "#FFC93C", "accent": "#FF6F91", "sky": ["#FFF1C1", "#FFFBEA"], "ground": "#8FD694" },
+      "keywords": [
+        "꿀벌",
+        "꽃",
+        "정원",
+        "자연"
+      ],
+      "price": 3900,
+      "ageMin": 4,
+      "ageMax": 8,
+      "previewPages": 3,
+      "salesCount": 980,
+      "categorySlugs": [
+        "nature"
+      ],
+      "publishedAt": "2026-11-06T09:00:00+09:00",
+      "art": {
+        "scene": "garden",
+        "character": "bee",
+        "color": "#FFC93C",
+        "accent": "#FF6F91",
+        "sky": [
+          "#FFF1C1",
+          "#FFFBEA"
+        ],
+        "ground": "#8FD694"
+      },
       "pages": [
         "마을 끝에 오래된 정원이 있었어요. 그런데 올해는 꽃이 잘 피지 않아 정원이 조용했어요.",
         "꿀벌 윙윙이는 고민했어요. \"꽃들이 왜 기운이 없을까?\" 해님이 대답했어요. \"꽃가루를 나눠 줄 친구가 필요해.\"",
@@ -172,10 +390,34 @@
       "storeProductId": "storybook_009",
       "title": "무지개 다리 너머",
       "description": "비 그친 오후, 여우 소녀 루루는 무지개 끝을 찾아 모험을 떠나요. 일곱 빛깔 마을에서 저마다 다른 친구들을 만나며 다름의 아름다움을 배우는 이야기.",
-      "keywords": ["무지개", "여우", "모험", "색깔", "다름"],
-      "price": 5900, "ageMin": 6, "ageMax": 10, "previewPages": 3, "salesCount": 760,
-      "categorySlugs": ["adventure", "friendship"], "publishedAt": "2026-11-10T09:00:00+09:00",
-      "art": { "scene": "sky", "character": "fox", "color": "#F28C38", "accent": "#9B5DE5", "sky": ["#A0E7E5", "#FBE7C6"], "ground": "#B4F8C8" },
+      "keywords": [
+        "무지개",
+        "여우",
+        "모험",
+        "색깔",
+        "다름"
+      ],
+      "price": 5900,
+      "ageMin": 6,
+      "ageMax": 10,
+      "previewPages": 3,
+      "salesCount": 760,
+      "categorySlugs": [
+        "adventure",
+        "friendship"
+      ],
+      "publishedAt": "2026-11-10T09:00:00+09:00",
+      "art": {
+        "scene": "sky",
+        "character": "fox",
+        "color": "#F28C38",
+        "accent": "#9B5DE5",
+        "sky": [
+          "#A0E7E5",
+          "#FBE7C6"
+        ],
+        "ground": "#B4F8C8"
+      },
       "pages": [
         "비가 그친 오후, 하늘에 커다란 무지개가 걸렸어요. 여우 소녀 루루는 무지개 끝이 어디인지 궁금했어요.",
         "\"무지개 끝에는 무엇이 있을까?\" 루루는 작은 가방을 메고 언덕 너머로 달려갔어요.",
@@ -192,10 +434,33 @@
       "storeProductId": "storybook_010",
       "title": "혼자서도 척척 곰돌이",
       "description": "유치원에 가기 전 혼자서 옷 입기, 신발 신기, 가방 챙기기에 도전하는 곰돌이 토토. 스스로 해내는 뿌듯함을 느끼는 생활 습관 동화.",
-      "keywords": ["곰", "혼자서", "습관", "유치원", "옷 입기"],
-      "price": 2900, "ageMin": 3, "ageMax": 6, "previewPages": 2, "salesCount": 1120,
-      "categorySlugs": ["habits"], "publishedAt": "2026-11-14T09:00:00+09:00",
-      "art": { "scene": "forest", "character": "bear", "color": "#A47148", "accent": "#06D6A0", "sky": ["#C9F2E3", "#F2FFF9"], "ground": "#B5E48C" },
+      "keywords": [
+        "곰",
+        "혼자서",
+        "습관",
+        "유치원",
+        "옷 입기"
+      ],
+      "price": 2900,
+      "ageMin": 3,
+      "ageMax": 6,
+      "previewPages": 2,
+      "salesCount": 1120,
+      "categorySlugs": [
+        "habits"
+      ],
+      "publishedAt": "2026-11-14T09:00:00+09:00",
+      "art": {
+        "scene": "forest",
+        "character": "bear",
+        "color": "#A47148",
+        "accent": "#06D6A0",
+        "sky": [
+          "#C9F2E3",
+          "#F2FFF9"
+        ],
+        "ground": "#B5E48C"
+      },
       "pages": [
         "따르릉! 아침 알람이 울렸어요. 곰돌이 토토는 오늘 아주 큰 결심을 했어요. \"오늘은 혼자서 해 볼 거야!\"",
         "먼저 옷 입기에 도전! 머리를 쏙, 팔을 쏙쏙. 앗, 앞뒤가 바뀌었네? 토토는 다시 천천히 입었어요.",
@@ -205,6 +470,50 @@
         "엄마가 깜짝 놀라며 말했어요. \"우와, 토토가 혼자서 다 했네!\" 토토는 볼이 발그레해졌어요.",
         "유치원 가는 길, 토토의 발걸음은 깡충깡충 가벼웠어요. 스스로 해낸 아침은 참 상쾌했거든요.",
         "\"내일은 단추 잠그기에 도전해야지!\" 혼자서도 척척 곰돌이 토토의 도전은 계속돼요."
+      ]
+    },
+    {
+      "id": "b0000001-5b00-4c00-8000-000000000011",
+      "storeProductId": "storybook_011",
+      "title": "꼬마 여우 단풍이의 반딧불 호수",
+      "description": "처음으로 혼자 길을 나선 꼬마 여우 단풍이는 숲에서 작은 친구를 만나요. 함께 징검다리를 건너 반딧불 호수에 닿는 따뜻한 용기 이야기.",
+      "keywords": [
+        "여우",
+        "반딧불",
+        "호수",
+        "친구",
+        "용기"
+      ],
+      "price": 3900,
+      "ageMin": 4,
+      "ageMax": 7,
+      "previewPages": 3,
+      "salesCount": 0,
+      "categorySlugs": [
+        "adventure",
+        "friendship"
+      ],
+      "publishedAt": "2026-12-29T20:00:00+09:00",
+      "art": {
+        "scene": "forest",
+        "character": "fox",
+        "color": "#E8863A",
+        "accent": "#C0392B",
+        "sky": [
+          "#5B6FA8",
+          "#F2B38A"
+        ],
+        "ground": "#4F7A4B"
+      },
+      "pages": [
+        "해가 지는 숲속, 꼬마 여우 단풍이는 빨간 목도리를 꼭 여몄어요. 오늘은 처음으로 혼자서 반딧불 호수까지 가 보기로 했거든요. \"할 수 있어. 나는 씩씩한 단풍이니까!\"",
+        "숲길에 들어서자 나뭇잎이 사각사각 소리를 냈어요. 단풍이의 귀가 쫑긋 올라갔어요. 그런데 길 한가운데에 커다란 통나무가 떡하니 누워 있었어요.",
+        "단풍이는 통나무 위로 폴짝 뛰어 보았지만 앞발이 닿지 않았어요. \"아이고, 어떻게 넘지?\" 그때 통나무 밑에서 작은 소리가 들렸어요. \"찍찍, 나 좀 도와줘!\"",
+        "통나무 밑에는 아기 쥐 도리가 꼬리가 끼어 울상을 짓고 있었어요. 단풍이는 두 앞발로 통나무를 영차영차 밀었어요. 통나무가 조금 움직이자 도리가 쏙 빠져나왔어요.",
+        "\"고마워, 단풍아! 내가 호수로 가는 지름길을 알아.\" 도리가 앞장서서 달렸어요. 둘은 이슬 맺힌 풀숲을 지나 징검다리 앞에 멈춰 섰어요.",
+        "징검다리 아래로 시냇물이 졸졸졸 흘렀어요. 단풍이는 무서워서 다리가 덜덜 떨렸어요. \"하나, 둘, 셋 하고 같이 건너자.\" 도리가 단풍이의 앞발을 꼭 잡아 주었어요.",
+        "둘은 \"하나, 둘, 셋!\" 하고 한 칸씩 건넜어요. 마지막 돌을 폴짝 밟자 눈앞이 환해졌어요. 호수 위에서 반딧불이들이 반짝반짝 춤을 추고 있었어요.",
+        "단풍이는 호수 앞에서 조용히 소원을 빌었어요. \"씩씩하게 자라게 해 주세요. 좋은 친구랑 오래오래 함께하게 해 주세요.\" 돌아오는 길, 반딧불 하나가 단풍이의 목도리 위에 살포시 내려앉았어요."
       ]
     }
   ]
